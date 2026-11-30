@@ -238,11 +238,11 @@ Rotina padrao de release:
 
 1. atualizar a versao em `package.json`;
 2. atualizar `Version` em `style.css`;
-3. atualizar `Stable tag` em `readme.txt`;
+3. atualizar `Stable tag` em `readme.txt` e a entrada do changelog;
 4. rodar `npm run validate`;
-5. abrir PR com as mudancas de release.
+5. abrir PR com as mudancas de release e levar o merge ate a `main`.
 
-Nao crie tags manualmente por padrao. A tag manual so deve ser usada se houver decisao explicita de recuperacao.
+O push na `main` dispara `.github/workflows/release.yml`, que cria a tag `vX.Y.Z` e publica o ZIP. Se essa versao ja tiver release, a pipeline pula a publicacao. Nao crie tags manualmente por padrao. A tag manual so deve ser usada se houver decisao explicita de recuperacao. O passo a passo para pessoas esta em `docs/development.md`.
 
 ## Validade de distribuicao
 

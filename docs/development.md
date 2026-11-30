@@ -119,13 +119,23 @@ O ZIP final fica em `dist/proenem-wordpress-theme.zip`.
 
 ## Releases e atualizacoes do tema
 
-Releases sao publicadas a partir de tags versionadas:
+A publicacao e da pipeline. O push na `main` dispara `.github/workflows/release.yml`.
+
+O workflow le a versao de `package.json`, cria a tag `vX.Y.Z` se ela ainda nao existe, confere se `package.json`, `style.css` e `readme.txt` trazem o mesmo numero, roda `npm run validate` e publica `dist/proenem-wordpress-theme.zip` na GitHub Release.
+
+Se a release dessa versao ja existe, a pipeline nao publica de novo. Uma mudanca nova precisa subir a versao antes de chegar na `main`:
+
+1. `version` em `package.json`;
+2. `Version` em `style.css`;
+3. `Stable tag` em `readme.txt`, com a entrada correspondente no changelog.
+
+A tag manual fica so para recuperacao:
 
 ```bash
 git tag v0.2.0
 git push origin v0.2.0
 ```
 
-O workflow de release valida se a tag bate com `package.json`, `style.css` e `readme.txt`, roda `npm run validate` e publica o ZIP `dist/proenem-wordpress-theme.zip` na GitHub Release.
+No fluxo normal, quem cria a tag e o workflow.
 
 O tema usa GitHub Releases para informar atualizacoes ao admin do WordPress. Essa rotina assume que o repositorio e suas releases estao publicamente acessiveis.
