@@ -97,21 +97,21 @@ for (const variant of VARIANTS) {
     await expect(enemPro).toHaveClass(/is-featured/);
     await expect(enemPro.getByRole("heading", { level: 3 })).toHaveText("ENEM PRO");
     await expect(enemPro.locator(".pro-home-plan-card__label")).toHaveText("Estude no seu ritmo");
-    await expect(enemPro.locator(".pro-home-plan-card__price-amount")).toHaveText(/12x de R\$\s*32,89/);
-    await expect(enemPro.locator(".pro-home-plan-card__price")).toContainText("ou R$ 394,68 à vista");
+    await expect(enemPro.locator(".pro-home-plan-card__price-amount")).toHaveText(/12x de R\$\s*46,99\s*\/ ano/);
+    await expect(enemPro.locator(".pro-home-plan-card__price")).toContainText("ou R$ 563,83 / ano à vista");
     await expect(enemPro.getByRole("link", { name: /quero o enem pro/i })).toHaveAttribute(
       "href",
-      "https://pay.hotmart.com/T102416176R?off=5na5b8bl&checkoutMode=10&bid=1793364000853&utm_source=site&utm_medium=home&utm_campaign=botao-home",
+      "https://pay.hotmart.com/T102416176R?off=g8l1zrus&checkoutMode=10&bid=1793301508286",
     );
 
     const medPerformance = cards.nth(1);
     await expect(medPerformance.getByRole("heading", { level: 3 })).toHaveText("MED Performance");
     await expect(medPerformance.locator(".pro-home-plan-card__label")).toHaveText("Foco no resultado");
-    await expect(medPerformance.locator(".pro-home-plan-card__price-amount")).toHaveText(/12x de R\$\s*59,88/);
-    await expect(medPerformance.locator(".pro-home-plan-card__price")).toContainText("ou R$ 718,56 à vista");
+    await expect(medPerformance.locator(".pro-home-plan-card__price-amount")).toHaveText(/12x de R\$\s*85,54/);
+    await expect(medPerformance.locator(".pro-home-plan-card__price")).toContainText("ou R$ 1.026,51 à vista");
     await expect(medPerformance.getByRole("link", { name: /quero a med performance/i })).toHaveAttribute(
       "href",
-      "https://pay.hotmart.com/E108194423D?off=7rzl89vv&bid=1793197504456&utm_source=site&utm_medium=home&utm_campaign=botao-home",
+      "https://pay.hotmart.com/E108194423D?off=mb4xzd1w&bid=1796074363004",
     );
 
     await expect(page.locator(".pro-home-plan-card__guarantee")).toHaveCount(2);
@@ -135,7 +135,7 @@ for (const variant of VARIANTS) {
       "Quanto custa e como posso pagar?",
       "E se eu não gostar?",
     ]);
-    await expect(page.locator(".pen-faq-section")).toContainText("12x de R$ 32,89 ou R$ 394,68 à vista");
+    await expect(page.locator(".pen-faq-section")).toContainText("12x de R$ 46,99 / ano ou R$ 563,83 / ano à vista");
     await expect(page.locator(".pen-faq-section")).not.toContainText("Turma Intensiva");
   });
 
@@ -163,18 +163,18 @@ for (const variant of VARIANTS) {
 test("home variant prova states the same ENEM PRO price as the plan card", async ({ page }) => {
   await page.goto("/?pagename=e2e-home-variant-prova");
 
-  await expect(page.locator(".pro-hero-proof__price")).toContainText("12x de R$ 32,89");
+  await expect(page.locator(".pro-hero-proof__price")).toContainText("12x de R$ 46,99 / ano");
   await expect(page.locator(".pro-hero-proof__price")).not.toContainText("29,90");
   await expect(
     page.locator(".pen-plan-card.is-featured .pro-home-plan-card__price-amount"),
-  ).toHaveText(/12x de R\$\s*32,89/);
+  ).toHaveText(/12x de R\$\s*46,99\s*\/ ano/);
 });
 
 test("home variant oferta sells ENEM PRO for 12 months in the hero", async ({ page }) => {
   await page.goto("/?pagename=e2e-home-variant-oferta");
 
-  await expect(page.locator(".pro-hero-offer__price-value")).toHaveText("R$ 32,89");
+  await expect(page.locator(".pro-hero-offer__price-value")).toHaveText("R$ 46,99 / ano");
   await expect(page.locator(".pro-hero-offer__price-details")).toHaveText(
-    "ou R$ 394,68 à vista, com 12 meses de acesso",
+    "ou R$ 563,83 / ano à vista, com 12 meses de acesso",
   );
 });
