@@ -60,8 +60,7 @@ $plans = array(
 		'name'          => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
 		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
 		'price'         => __( '46,99', 'proenem-wordpress-theme' ),
-		'price_suffix'  => __( '/ ano', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 563,83 / ano à vista', 'proenem-wordpress-theme' ),
+		'price_details' => __( 'ou R$ 563,83 à vista', 'proenem-wordpress-theme' ),
 		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 		'summary'       => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
 		'featured'      => true,
@@ -126,7 +125,7 @@ $faq_items = array(
 	),
 	array(
 		'question' => __( 'Quanto custa e como posso pagar?', 'proenem-wordpress-theme' ),
-		'answer'   => __( 'O ENEM PRO custa 12x de R$ 46,99 / ano ou R$ 563,83 / ano à vista.', 'proenem-wordpress-theme' ),
+		'answer'   => __( 'O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista.', 'proenem-wordpress-theme' ),
 	),
 	array(
 		'question' => __( 'E se eu não gostar?', 'proenem-wordpress-theme' ),
@@ -570,9 +569,7 @@ $subjects = array(
 						<?php endforeach; ?>
 					</ul>
 					<div class="pro-home-plan-card__price">
-						<strong class="pro-home-plan-card__price-amount">
-							<span><?php echo esc_html( $plan['price_prefix'] ); ?></span><?php echo esc_html( $plan['price'] ); ?><?php if ( ! empty( $plan['price_suffix'] ) ) : ?><span><?php echo esc_html( $plan['price_suffix'] ); ?></span><?php endif; ?>
-						</strong>
+						<strong class="pro-home-plan-card__price-amount"><span><?php echo esc_html( $plan['price_prefix'] ); ?></span><?php echo esc_html( $plan['price'] ); ?></strong>
 						<?php if ( ! empty( $plan['price_discount'] ) ) : ?>
 							<span class="pro-home-plan-card__discount"><?php echo esc_html( $plan['price_discount'] ); ?></span>
 						<?php endif; ?>
