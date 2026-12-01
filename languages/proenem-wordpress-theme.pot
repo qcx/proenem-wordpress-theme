@@ -2,7 +2,7 @@
 # This file is distributed under the Proprietary.
 msgid ""
 msgstr ""
-"Project-Id-Version: Proenem 0.24.4\n"
+"Project-Id-Version: Proenem 0.24.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/proenem-wordpress-theme\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Proenem\n"
@@ -2410,11 +2410,11 @@ msgid "12x de"
 msgstr ""
 
 #: inc/home-shared.php:261
-msgid "R$ 32,89"
+msgid "R$ 46,99"
 msgstr ""
 
 #: inc/home-shared.php:262
-msgid "ou R$ 394,68 à vista, com 12 meses de acesso"
+msgid "ou R$ 563,83 à vista, com 12 meses de acesso"
 msgstr ""
 
 #: inc/home-shared.php:284
@@ -4397,11 +4397,11 @@ msgid "Compartilhar no LinkedIn"
 msgstr ""
 
 #: template-parts/home/sections.php:62
-msgid "32,89"
+msgid "46,99"
 msgstr ""
 
 #: template-parts/home/sections.php:63
-msgid "ou R$ 394,68 à vista"
+msgid "ou R$ 563,83 à vista"
 msgstr ""
 
 #: template-parts/home/sections.php:65
@@ -4441,11 +4441,11 @@ msgid "MED Performance"
 msgstr ""
 
 #: template-parts/home/sections.php:84
-msgid "59,88"
+msgid "85,54"
 msgstr ""
 
 #: template-parts/home/sections.php:85
-msgid "ou R$ 718,56 à vista"
+msgid "ou R$ 1.026,51 à vista"
 msgstr ""
 
 #: template-parts/home/sections.php:87
@@ -4533,7 +4533,7 @@ msgid "Quanto custa e como posso pagar?"
 msgstr ""
 
 #: template-parts/home/sections.php:128
-msgid "O ENEM PRO custa 12x de R$ 32,89 ou R$ 394,68 à vista."
+msgid "O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista."
 msgstr ""
 
 #: template-parts/home/sections.php:188

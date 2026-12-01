@@ -17,7 +17,7 @@ msgstr ""
 # This file is distributed under the Proprietary.
 msgid ""
 msgstr ""
-"Project-Id-Version: Proenem 0.24.4\n"
+"Project-Id-Version: Proenem 0.24.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/proenem-wordpress-theme\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Proenem\n"
@@ -2425,12 +2425,12 @@ msgid "12x de"
 msgstr "12x de"
 
 #: inc/home-shared.php:261
-msgid "R$ 32,89"
-msgstr "R$ 32,89"
+msgid "R$ 46,99"
+msgstr "R$ 46,99"
 
 #: inc/home-shared.php:262
-msgid "ou R$ 394,68 à vista, com 12 meses de acesso"
-msgstr "ou R$ 394,68 à vista, com 12 meses de acesso"
+msgid "ou R$ 563,83 à vista, com 12 meses de acesso"
+msgstr "ou R$ 563,83 à vista, com 12 meses de acesso"
 
 #: inc/home-shared.php:284
 #: inc/template-tags.php:2292
@@ -4412,12 +4412,12 @@ msgid "Compartilhar no LinkedIn"
 msgstr "Compartilhar no LinkedIn"
 
 #: template-parts/home/sections.php:62
-msgid "32,89"
-msgstr "32,89"
+msgid "46,99"
+msgstr "46,99"
 
 #: template-parts/home/sections.php:63
-msgid "ou R$ 394,68 à vista"
-msgstr "ou R$ 394,68 à vista"
+msgid "ou R$ 563,83 à vista"
+msgstr "ou R$ 563,83 à vista"
 
 #: template-parts/home/sections.php:65
 msgid "Tudo o que você precisa para organizar sua preparação para o Enem."
@@ -4456,12 +4456,12 @@ msgid "MED Performance"
 msgstr "MED Performance"
 
 #: template-parts/home/sections.php:84
-msgid "59,88"
-msgstr "59,88"
+msgid "85,54"
+msgstr "85,54"
 
 #: template-parts/home/sections.php:85
-msgid "ou R$ 718,56 à vista"
-msgstr "ou R$ 718,56 à vista"
+msgid "ou R$ 1.026,51 à vista"
+msgstr "ou R$ 1.026,51 à vista"
 
 #: template-parts/home/sections.php:87
 msgid "Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação."
@@ -4548,8 +4548,8 @@ msgid "Quanto custa e como posso pagar?"
 msgstr "Quanto custa e como posso pagar?"
 
 #: template-parts/home/sections.php:128
-msgid "O ENEM PRO custa 12x de R$ 32,89 ou R$ 394,68 à vista."
-msgstr "O ENEM PRO custa 12x de R$ 32,89 ou R$ 394,68 à vista."
+msgid "O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista."
+msgstr "O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista."
 
 #: template-parts/home/sections.php:188
 #: template-parts/home/sections.php:596

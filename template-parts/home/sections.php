@@ -59,14 +59,14 @@ $plans = array(
 	array(
 		'name'          => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
 		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => __( '32,89', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 394,68 à vista', 'proenem-wordpress-theme' ),
+		'price'         => __( '46,99', 'proenem-wordpress-theme' ),
+		'price_details' => __( 'ou R$ 563,83 à vista', 'proenem-wordpress-theme' ),
 		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 		'summary'       => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
 		'featured'      => true,
 		'label'         => __( 'Estude no seu ritmo', 'proenem-wordpress-theme' ),
 		'button_label'  => __( 'Quero o Enem Pro', 'proenem-wordpress-theme' ),
-		'button_url'    => 'https://pay.hotmart.com/T102416176R?off=5na5b8bl&checkoutMode=10&bid=1793364000853&utm_source=site&utm_medium=home&utm_campaign=botao-home',
+		'button_url'    => 'https://pay.hotmart.com/T102416176R?off=g8l1zrus&checkoutMode=10&bid=1793301508286',
 		'features'      => array(
 			__( 'Diagnóstico inicial e nota prevista', 'proenem-wordpress-theme' ),
 			__( 'Cronograma de estudos personalizado até a prova', 'proenem-wordpress-theme' ),
@@ -81,13 +81,13 @@ $plans = array(
 	array(
 		'name'          => __( 'MED Performance', 'proenem-wordpress-theme' ),
 		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => __( '59,88', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 718,56 à vista', 'proenem-wordpress-theme' ),
+		'price'         => __( '85,54', 'proenem-wordpress-theme' ),
+		'price_details' => __( 'ou R$ 1.026,51 à vista', 'proenem-wordpress-theme' ),
 		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 		'summary'       => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
 		'label'         => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
 		'button_label'  => __( 'Quero a Med Performance', 'proenem-wordpress-theme' ),
-		'button_url'    => 'https://pay.hotmart.com/E108194423D?off=7rzl89vv&bid=1793197504456&utm_source=site&utm_medium=home&utm_campaign=botao-home',
+		'button_url'    => 'https://pay.hotmart.com/E108194423D?off=mb4xzd1w&bid=1796074363004',
 		'features'      => array(
 			__( 'Acesso até dezembro de 2027', 'proenem-wordpress-theme' ),
 			__( 'Plano de estudos personalizado e curso de nivelamento', 'proenem-wordpress-theme' ),
@@ -125,7 +125,7 @@ $faq_items = array(
 	),
 	array(
 		'question' => __( 'Quanto custa e como posso pagar?', 'proenem-wordpress-theme' ),
-		'answer'   => __( 'O ENEM PRO custa 12x de R$ 32,89 ou R$ 394,68 à vista.', 'proenem-wordpress-theme' ),
+		'answer'   => __( 'O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista.', 'proenem-wordpress-theme' ),
 	),
 	array(
 		'question' => __( 'E se eu não gostar?', 'proenem-wordpress-theme' ),
