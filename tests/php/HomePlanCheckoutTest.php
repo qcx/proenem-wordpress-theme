@@ -78,4 +78,33 @@ class HomePlanCheckoutTest extends WP_UnitTestCase {
 		set_theme_mod( proenem_home_plan_checkout_setting_id( 'med_installment' ), '   ' );
 		$this->assertSame( '85,54', proenem_get_home_plan_price( 'med_installment' ) );
 	}
+
+	/**
+	 * Card copy keeps the theme text, and a cleared badge is hidden.
+	 *
+	 * @return void
+	 */
+	public function test_copy_falls_back_and_a_cleared_label_stays_empty() {
+		$this->assertSame( 'ENEM PRO', proenem_get_home_plan_copy( 'enem_pro_name' ) );
+		$this->assertSame( 'Quero a Med Performance', proenem_get_home_plan_copy( 'med_button' ) );
+
+		set_theme_mod( proenem_home_plan_checkout_setting_id( 'med_label' ), '   ' );
+		$this->assertSame( '', proenem_get_home_plan_copy( 'med_label', true ) );
+		$this->assertSame( 'Foco no resultado', proenem_get_home_plan_copy( 'med_label' ) );
+	}
+
+	/**
+	 * Included items are one line each, and a blank line is ignored.
+	 *
+	 * @return void
+	 */
+	public function test_features_split_saved_lines() {
+		set_theme_mod(
+			proenem_home_plan_checkout_setting_id( 'enem_pro_features' ),
+			"Aulas\n\nSimulados\n"
+		);
+
+		$this->assertSame( array( 'Aulas', 'Simulados' ), proenem_get_home_plan_features( 'enem_pro' ) );
+		$this->assertContains( 'Comunidade de redação', proenem_get_home_plan_features( 'med' ) );
+	}
 }

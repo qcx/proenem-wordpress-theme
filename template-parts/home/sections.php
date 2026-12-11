@@ -56,62 +56,8 @@ $subject_icon_svg = static function ( $icon ) {
 };
 
 $plans = array(
-	array(
-		'name'          => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
-		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => proenem_get_home_plan_price( 'enem_pro_installment' ),
-		'price_details' => sprintf(
-			/* translators: %s: cash price. */
-			__( 'ou R$ %s à vista', 'proenem-wordpress-theme' ),
-			proenem_get_home_plan_price( 'enem_pro_cash' )
-		),
-		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
-		'summary'       => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
-		'featured'      => true,
-		'label'         => __( 'Estude no seu ritmo', 'proenem-wordpress-theme' ),
-		'button_label'  => __( 'Quero o Enem Pro', 'proenem-wordpress-theme' ),
-		'button_url'    => proenem_get_home_plan_checkout_url( 'enem_pro' ),
-		'features'      => array(
-			__( 'Diagnóstico inicial e nota prevista', 'proenem-wordpress-theme' ),
-			__( 'Cronograma de estudos personalizado até a prova', 'proenem-wordpress-theme' ),
-			__( 'Aulas gravadas com professores do Pro', 'proenem-wordpress-theme' ),
-			__( 'Apostilas completas em PDF', 'proenem-wordpress-theme' ),
-			__( 'Banco de questões para praticar', 'proenem-wordpress-theme' ),
-			__( 'Simulados com nota TRI', 'proenem-wordpress-theme' ),
-			__( '2 correções de redação por mês', 'proenem-wordpress-theme' ),
-			__( 'Acesso por 12 meses', 'proenem-wordpress-theme' ),
-		),
-	),
-	array(
-		'name'          => __( 'MED Performance', 'proenem-wordpress-theme' ),
-		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => proenem_get_home_plan_price( 'med_installment' ),
-		'price_details' => sprintf(
-			/* translators: %s: cash price. */
-			__( 'ou R$ %s à vista', 'proenem-wordpress-theme' ),
-			proenem_get_home_plan_price( 'med_cash' )
-		),
-		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
-		'summary'       => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
-		'label'         => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
-		'button_label'  => __( 'Quero a Med Performance', 'proenem-wordpress-theme' ),
-		'button_url'    => proenem_get_home_plan_checkout_url( 'med' ),
-		'features'      => array(
-			__( 'Acesso até dezembro de 2027', 'proenem-wordpress-theme' ),
-			__( 'Plano de estudos personalizado e curso de nivelamento', 'proenem-wordpress-theme' ),
-			__( '576 módulos de aulas gravadas e apostilas em PDF', 'proenem-wordpress-theme' ),
-			__( 'Banco com mais de 50 mil questões', 'proenem-wordpress-theme' ),
-			__( 'Aprofundamentos em Matemática e Natureza', 'proenem-wordpress-theme' ),
-			__( '10 simulados com nota TRI', 'proenem-wordpress-theme' ),
-			__( 'Check-ups semanais com boletim de desempenho', 'proenem-wordpress-theme' ),
-			__( 'Assistente virtual de estudos e tira-dúvidas', 'proenem-wordpress-theme' ),
-			__( '4 correções de redação por mês', 'proenem-wordpress-theme' ),
-			__( 'A partir de fevereiro de 2027:', 'proenem-wordpress-theme' ),
-			__( 'Aulas ao vivo de seg a sex', 'proenem-wordpress-theme' ),
-			__( 'Mentoria de Performance VIP e metodologia Arrase na TRI', 'proenem-wordpress-theme' ),
-			__( 'Comunidade de redação', 'proenem-wordpress-theme' ),
-		),
-	),
+	proenem_get_home_variant_plan( 'enem_pro', true ),
+	proenem_get_home_variant_plan( 'med', false ),
 );
 
 $faq_items = array(
@@ -134,8 +80,10 @@ $faq_items = array(
 	array(
 		'question' => __( 'Quanto custa e como posso pagar?', 'proenem-wordpress-theme' ),
 		'answer'   => sprintf(
-			/* translators: 1: installment price, 2: cash price. */
-			__( 'O ENEM PRO custa 12x de R$ %1$s ou R$ %2$s à vista.', 'proenem-wordpress-theme' ),
+			/* translators: 1: plan name. 2: price prefix, e.g. 12x de R$. 3: installment price. 4: cash price. */
+			__( 'O %1$s custa %2$s %3$s ou R$ %4$s à vista.', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_copy( 'enem_pro_name' ),
+			proenem_get_home_plan_copy( 'enem_pro_prefix' ),
 			proenem_get_home_plan_price( 'enem_pro_installment' ),
 			proenem_get_home_plan_price( 'enem_pro_cash' )
 		),
@@ -560,10 +508,10 @@ $subjects = array(
 		<div class="pro-home-pricing__header">
 			<div class="pro-home-pricing__intro">
 				<h2 id="pro-pricing-title">
-					<?php esc_html_e( 'Sua preparação completa.', 'proenem-wordpress-theme' ); ?><br>
-					<span class="pro-home-pricing__title-line"><?php esc_html_e( 'Do diagnóstico', 'proenem-wordpress-theme' ); ?> <strong><?php esc_html_e( 'até a prova.', 'proenem-wordpress-theme' ); ?></strong></span>
+					<?php echo esc_html( proenem_get_home_plan_copy( 'section_title' ) ); ?><br>
+					<span class="pro-home-pricing__title-line"><?php echo esc_html( proenem_get_home_plan_copy( 'section_lead' ) ); ?> <strong><?php echo esc_html( proenem_get_home_plan_copy( 'section_emphasis' ) ); ?></strong></span>
 				</h2>
-				<p><?php esc_html_e( 'Plataforma completa por 12 meses, com diagnóstico, plano personalizado, aulas, questões, simulados e redação. Com 7 dias de garantia.', 'proenem-wordpress-theme' ); ?></p>
+				<p><?php echo esc_html( proenem_get_home_plan_copy( 'section_intro' ) ); ?></p>
 			</div>
 		</div>
 		<div class="pen-plan-grid pro-home-plan-grid--duo">

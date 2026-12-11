@@ -51,7 +51,7 @@ function proenem_customize_register( $wp_customize ) {
 		'proenem_home_plans_section',
 		array(
 			'title'       => esc_html__( 'Planos da home', 'proenem-wordpress-theme' ),
-			'description' => esc_html__( 'Links e preços dos dois planos nas variantes da home. Um campo vazio volta ao valor que veio com o tema.', 'proenem-wordpress-theme' ),
+			'description' => esc_html__( 'Textos, preços e links dos dois planos nas variantes da home. Um campo vazio volta ao valor que veio com o tema.', 'proenem-wordpress-theme' ),
 			'priority'    => 160,
 		)
 	);
@@ -64,7 +64,7 @@ function proenem_customize_register( $wp_customize ) {
 			array(
 				'default'           => $setting['default'],
 				'capability'        => 'edit_theme_options',
-				'sanitize_callback' => 'url' === $setting['type'] ? 'esc_url_raw' : 'proenem_sanitize_home_plan_price',
+				'sanitize_callback' => proenem_home_plan_setting_sanitizer( $setting['type'] ),
 				'transport'         => 'refresh',
 				'type'              => 'theme_mod',
 			)
@@ -77,7 +77,7 @@ function proenem_customize_register( $wp_customize ) {
 				'description' => $setting['description'],
 				'section'     => 'proenem_home_plans_section',
 				'settings'    => $id,
-				'type'        => $setting['type'],
+				'type'        => proenem_home_plan_control_type( $setting['type'] ),
 			)
 		);
 	}
@@ -167,25 +167,215 @@ function proenem_get_home_plan_price_settings() {
 }
 
 /**
- * Get the Customizer fields of the home plans, with each plan's link next to its prices.
+ * Get the editable copy of the plans section and of each plan card.
+ *
+ * @return array<string,array{label:string,description:string,default:string,type:string}>
+ */
+function proenem_get_home_plan_copy_settings() {
+	$lines = static function ( array $items ) {
+		return implode( "\n", $items );
+	};
+
+	return array(
+		'section_title'     => array(
+			'label'       => __( 'Seção: título', 'proenem-wordpress-theme' ),
+			'description' => __( 'Primeira linha do título da seção de planos. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Sua preparação completa.', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'section_lead'      => array(
+			'label'       => __( 'Seção: complemento do título', 'proenem-wordpress-theme' ),
+			'description' => __( 'Trecho antes do destaque. Ex.: Do diagnóstico. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Do diagnóstico', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'section_emphasis'  => array(
+			'label'       => __( 'Seção: destaque do título', 'proenem-wordpress-theme' ),
+			'description' => __( 'Trecho em negrito. Ex.: até a prova. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'até a prova.', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'section_intro'     => array(
+			'label'       => __( 'Seção: texto de apoio', 'proenem-wordpress-theme' ),
+			'description' => __( 'Parágrafo abaixo do título. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Plataforma completa por 12 meses, com diagnóstico, plano personalizado, aulas, questões, simulados e redação. Com 7 dias de garantia.', 'proenem-wordpress-theme' ),
+			'type'        => 'textarea',
+		),
+		'enem_pro_label'    => array(
+			'label'       => __( 'ENEM PRO: selo', 'proenem-wordpress-theme' ),
+			'description' => __( 'Etiqueta acima do nome. Vazio esconde o selo.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Estude no seu ritmo', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'enem_pro_name'     => array(
+			'label'       => __( 'ENEM PRO: nome', 'proenem-wordpress-theme' ),
+			'description' => __( 'Nome do plano. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'enem_pro_summary'  => array(
+			'label'       => __( 'ENEM PRO: resumo', 'proenem-wordpress-theme' ),
+			'description' => __( 'Frase abaixo do nome. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
+			'type'        => 'textarea',
+		),
+		'enem_pro_features' => array(
+			'label'       => __( 'ENEM PRO: o que está incluso', 'proenem-wordpress-theme' ),
+			'description' => __( 'Um item por linha. Vazio volta à lista do tema.', 'proenem-wordpress-theme' ),
+			'default'     => $lines(
+				array(
+					__( 'Diagnóstico inicial e nota prevista', 'proenem-wordpress-theme' ),
+					__( 'Cronograma de estudos personalizado até a prova', 'proenem-wordpress-theme' ),
+					__( 'Aulas gravadas com professores do Pro', 'proenem-wordpress-theme' ),
+					__( 'Apostilas completas em PDF', 'proenem-wordpress-theme' ),
+					__( 'Banco de questões para praticar', 'proenem-wordpress-theme' ),
+					__( 'Simulados com nota TRI', 'proenem-wordpress-theme' ),
+					__( '2 correções de redação por mês', 'proenem-wordpress-theme' ),
+					__( 'Acesso por 12 meses', 'proenem-wordpress-theme' ),
+				)
+			),
+			'type'        => 'textarea',
+		),
+		'enem_pro_prefix'   => array(
+			'label'       => __( 'ENEM PRO: prefixo do preço', 'proenem-wordpress-theme' ),
+			'description' => __( 'Texto antes da parcela. Ex.: 12x de R$. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( '12x de R$', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'enem_pro_guarantee' => array(
+			'label'       => __( 'ENEM PRO: garantia', 'proenem-wordpress-theme' ),
+			'description' => __( 'Linha abaixo do botão. Vazio esconde a garantia.', 'proenem-wordpress-theme' ),
+			'default'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'enem_pro_button'   => array(
+			'label'       => __( 'ENEM PRO: texto do botão', 'proenem-wordpress-theme' ),
+			'description' => __( 'Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Quero o Enem Pro', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'med_label'         => array(
+			'label'       => __( 'MED Performance: selo', 'proenem-wordpress-theme' ),
+			'description' => __( 'Etiqueta acima do nome. Vazio esconde o selo.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'med_name'          => array(
+			'label'       => __( 'MED Performance: nome', 'proenem-wordpress-theme' ),
+			'description' => __( 'Nome do plano. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'MED Performance', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'med_summary'       => array(
+			'label'       => __( 'MED Performance: resumo', 'proenem-wordpress-theme' ),
+			'description' => __( 'Frase abaixo do nome. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
+			'type'        => 'textarea',
+		),
+		'med_features'      => array(
+			'label'       => __( 'MED Performance: o que está incluso', 'proenem-wordpress-theme' ),
+			'description' => __( 'Um item por linha. Vazio volta à lista do tema.', 'proenem-wordpress-theme' ),
+			'default'     => $lines(
+				array(
+					__( 'Acesso até dezembro de 2027', 'proenem-wordpress-theme' ),
+					__( 'Plano de estudos personalizado e curso de nivelamento', 'proenem-wordpress-theme' ),
+					__( '576 módulos de aulas gravadas e apostilas em PDF', 'proenem-wordpress-theme' ),
+					__( 'Banco com mais de 50 mil questões', 'proenem-wordpress-theme' ),
+					__( 'Aprofundamentos em Matemática e Natureza', 'proenem-wordpress-theme' ),
+					__( '10 simulados com nota TRI', 'proenem-wordpress-theme' ),
+					__( 'Check-ups semanais com boletim de desempenho', 'proenem-wordpress-theme' ),
+					__( 'Assistente virtual de estudos e tira-dúvidas', 'proenem-wordpress-theme' ),
+					__( '4 correções de redação por mês', 'proenem-wordpress-theme' ),
+					__( 'A partir de fevereiro de 2027:', 'proenem-wordpress-theme' ),
+					__( 'Aulas ao vivo de seg a sex', 'proenem-wordpress-theme' ),
+					__( 'Mentoria de Performance VIP e metodologia Arrase na TRI', 'proenem-wordpress-theme' ),
+					__( 'Comunidade de redação', 'proenem-wordpress-theme' ),
+				)
+			),
+			'type'        => 'textarea',
+		),
+		'med_prefix'        => array(
+			'label'       => __( 'MED Performance: prefixo do preço', 'proenem-wordpress-theme' ),
+			'description' => __( 'Texto antes da parcela. Ex.: 12x de R$. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( '12x de R$', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'med_guarantee'     => array(
+			'label'       => __( 'MED Performance: garantia', 'proenem-wordpress-theme' ),
+			'description' => __( 'Linha abaixo do botão. Vazio esconde a garantia.', 'proenem-wordpress-theme' ),
+			'default'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+		'med_button'        => array(
+			'label'       => __( 'MED Performance: texto do botão', 'proenem-wordpress-theme' ),
+			'description' => __( 'Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
+			'default'     => __( 'Quero a Med Performance', 'proenem-wordpress-theme' ),
+			'type'        => 'text',
+		),
+	);
+}
+
+/**
+ * Get the Customizer fields of the home plans, grouped by plan.
  *
  * @return array<string,array{label:string,description:string,default:string,type:string}>
  */
 function proenem_get_home_plan_customizer_fields() {
 	$urls   = proenem_get_home_plan_checkout_settings();
 	$prices = proenem_get_home_plan_price_settings();
+	$copy   = proenem_get_home_plan_copy_settings();
 	$fields = array();
 
+	foreach ( array( 'section_title', 'section_lead', 'section_emphasis', 'section_intro' ) as $key ) {
+		$fields[ $key ] = $copy[ $key ];
+	}
+
 	foreach ( array( 'enem_pro', 'med' ) as $plan ) {
-		$fields[ $plan ] = array_merge( $urls[ $plan ], array( 'type' => 'url' ) );
+		foreach ( array( 'label', 'name', 'summary', 'features', 'prefix' ) as $part ) {
+			$key            = $plan . '_' . $part;
+			$fields[ $key ] = $copy[ $key ];
+		}
 
 		foreach ( array( 'installment', 'cash' ) as $part ) {
 			$key            = $plan . '_' . $part;
-			$fields[ $key ] = array_merge( $prices[ $key ], array( 'type' => 'text' ) );
+			$fields[ $key ] = array_merge( $prices[ $key ], array( 'type' => 'price' ) );
 		}
+
+		foreach ( array( 'guarantee', 'button' ) as $part ) {
+			$key            = $plan . '_' . $part;
+			$fields[ $key ] = $copy[ $key ];
+		}
+
+		$fields[ $plan ] = array_merge( $urls[ $plan ], array( 'type' => 'url' ) );
 	}
 
 	return $fields;
+}
+
+/**
+ * Resolve the sanitizer for a home plan Customizer field.
+ *
+ * @param string $type Field type.
+ * @return callable
+ */
+function proenem_home_plan_setting_sanitizer( $type ) {
+	$sanitizers = array(
+		'url'      => 'esc_url_raw',
+		'price'    => 'proenem_sanitize_home_plan_price',
+		'textarea' => 'sanitize_textarea_field',
+	);
+
+	return $sanitizers[ $type ] ?? 'sanitize_text_field';
+}
+
+/**
+ * Resolve the control type shown in the Customizer.
+ *
+ * @param string $type Field type.
+ * @return string
+ */
+function proenem_home_plan_control_type( $type ) {
+	return in_array( $type, array( 'url', 'textarea' ), true ) ? $type : 'text';
 }
 
 /**
@@ -262,4 +452,88 @@ function proenem_get_home_plan_price( $key ) {
 	$value   = proenem_sanitize_home_plan_price( $value );
 
 	return '' === $value ? $default : $value;
+}
+
+/**
+ * Get a piece of home plan copy.
+ *
+ * An empty saved value falls back to the text shipped with the theme, unless
+ * the field is allowed to be cleared.
+ *
+ * @param string $key         Setting key.
+ * @param bool   $allow_empty Whether a saved empty value stays empty.
+ * @return string
+ */
+function proenem_get_home_plan_copy( $key, $allow_empty = false ) {
+	$settings = proenem_get_home_plan_copy_settings();
+
+	if ( ! isset( $settings[ $key ] ) ) {
+		return '';
+	}
+
+	$default = $settings[ $key ]['default'];
+	$stored  = get_theme_mod( proenem_home_plan_checkout_setting_id( $key ), null );
+
+	if ( null === $stored || false === $stored ) {
+		return $default;
+	}
+
+	$value = 'textarea' === $settings[ $key ]['type'] ? sanitize_textarea_field( $stored ) : sanitize_text_field( $stored );
+	$value = trim( $value );
+
+	if ( '' === $value ) {
+		return $allow_empty ? '' : $default;
+	}
+
+	return $value;
+}
+
+/**
+ * Get the included items of a home plan, one saved line per item.
+ *
+ * @param string $plan Plan key, enem_pro or med.
+ * @return string[]
+ */
+function proenem_get_home_plan_features( $plan ) {
+	$lines = preg_split( '/\r\n|\r|\n/', proenem_get_home_plan_copy( $plan . '_features' ) );
+
+	if ( ! is_array( $lines ) ) {
+		return array();
+	}
+
+	return array_values(
+		array_filter(
+			array_map( 'trim', $lines ),
+			static function ( $line ) {
+				return '' !== $line;
+			}
+		)
+	);
+}
+
+/**
+ * Build one home plan card from the Customizer values.
+ *
+ * @param string $key      Plan key, enem_pro or med.
+ * @param bool   $featured Whether the card is highlighted.
+ * @return array<string,mixed>
+ */
+function proenem_get_home_variant_plan( $key, $featured ) {
+	return array(
+		'name'          => proenem_get_home_plan_copy( $key . '_name' ),
+		'price_prefix'  => proenem_get_home_plan_copy( $key . '_prefix' ),
+		'price'         => proenem_get_home_plan_price( $key . '_installment' ),
+		'price_details' => sprintf(
+			/* translators: %s: cash price. */
+			__( 'ou R$ %s à vista', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( $key . '_cash' )
+		),
+		'guarantee'     => proenem_get_home_plan_copy( $key . '_guarantee', true ),
+		'summary'       => proenem_get_home_plan_copy( $key . '_summary' ),
+		'featured'      => $featured,
+		'label'         => proenem_get_home_plan_copy( $key . '_label', true ),
+		'button_label'  => proenem_get_home_plan_copy( $key . '_button' ),
+		'button_url'    => proenem_get_home_plan_checkout_url( $key ),
+		'features'      => proenem_get_home_plan_features( $key ),
+	);
 }
