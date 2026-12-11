@@ -256,12 +256,20 @@ function proenem_home_image_source_set( $filename, $sizes ) {
  */
 function proenem_get_home_offer() {
 	$offer = array(
-		'name'          => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
+		'name'          => proenem_get_home_plan_copy( 'enem_pro_name' ),
 		'price_prefix'  => __( '12x de', 'proenem-wordpress-theme' ),
-		'price'         => __( 'R$ 46,99', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 563,83 à vista, com 12 meses de acesso', 'proenem-wordpress-theme' ),
-		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
-		'checkout_url'  => 'https://pay.hotmart.com/T102416176R?off=g8l1zrus&checkoutMode=10&bid=1793301508286',
+		'price'         => sprintf(
+			/* translators: %s: installment price. */
+			__( 'R$ %s', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( 'enem_pro_installment' )
+		),
+		'price_details' => sprintf(
+			/* translators: %s: cash price. */
+			__( 'ou R$ %s à vista, com 12 meses de acesso', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( 'enem_pro_cash' )
+		),
+		'guarantee'     => proenem_get_home_plan_copy( 'enem_pro_guarantee' ),
+		'checkout_url'  => proenem_get_home_plan_checkout_url( 'enem_pro' ),
 		'plans_url'     => proenem_get_home_cta_destination( 'plans' ),
 	);
 
