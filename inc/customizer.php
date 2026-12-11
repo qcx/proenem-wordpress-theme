@@ -177,49 +177,49 @@ function proenem_get_home_plan_copy_settings() {
 	};
 
 	return array(
-		'section_title'     => array(
+		'section_title'      => array(
 			'label'       => __( 'Seção: título', 'proenem-wordpress-theme' ),
 			'description' => __( 'Primeira linha do título da seção de planos. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Sua preparação completa.', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'section_lead'      => array(
+		'section_lead'       => array(
 			'label'       => __( 'Seção: complemento do título', 'proenem-wordpress-theme' ),
 			'description' => __( 'Trecho antes do destaque. Ex.: Do diagnóstico. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Do diagnóstico', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'section_emphasis'  => array(
+		'section_emphasis'   => array(
 			'label'       => __( 'Seção: destaque do título', 'proenem-wordpress-theme' ),
 			'description' => __( 'Trecho em negrito. Ex.: até a prova. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'até a prova.', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'section_intro'     => array(
+		'section_intro'      => array(
 			'label'       => __( 'Seção: texto de apoio', 'proenem-wordpress-theme' ),
 			'description' => __( 'Parágrafo abaixo do título. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Plataforma completa por 12 meses, com diagnóstico, plano personalizado, aulas, questões, simulados e redação. Com 7 dias de garantia.', 'proenem-wordpress-theme' ),
 			'type'        => 'textarea',
 		),
-		'enem_pro_label'    => array(
+		'enem_pro_label'     => array(
 			'label'       => __( 'ENEM PRO: selo', 'proenem-wordpress-theme' ),
 			'description' => __( 'Etiqueta acima do nome. Vazio esconde o selo.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Estude no seu ritmo', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'enem_pro_name'     => array(
+		'enem_pro_name'      => array(
 			'label'       => __( 'ENEM PRO: nome', 'proenem-wordpress-theme' ),
 			'description' => __( 'Nome do plano. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'enem_pro_summary'  => array(
+		'enem_pro_summary'   => array(
 			'label'       => __( 'ENEM PRO: resumo', 'proenem-wordpress-theme' ),
 			'description' => __( 'Frase abaixo do nome. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
 			'type'        => 'textarea',
 		),
-		'enem_pro_features' => array(
+		'enem_pro_features'  => array(
 			'label'       => __( 'ENEM PRO: o que está incluso', 'proenem-wordpress-theme' ),
 			'description' => __( 'Um item por linha. Vazio volta à lista do tema.', 'proenem-wordpress-theme' ),
 			'default'     => $lines(
@@ -236,7 +236,7 @@ function proenem_get_home_plan_copy_settings() {
 			),
 			'type'        => 'textarea',
 		),
-		'enem_pro_prefix'   => array(
+		'enem_pro_prefix'    => array(
 			'label'       => __( 'ENEM PRO: prefixo do preço', 'proenem-wordpress-theme' ),
 			'description' => __( 'Texto antes da parcela. Ex.: 12x de R$. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( '12x de R$', 'proenem-wordpress-theme' ),
@@ -248,31 +248,31 @@ function proenem_get_home_plan_copy_settings() {
 			'default'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'enem_pro_button'   => array(
+		'enem_pro_button'    => array(
 			'label'       => __( 'ENEM PRO: texto do botão', 'proenem-wordpress-theme' ),
 			'description' => __( 'Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Quero o Enem Pro', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'med_label'         => array(
+		'med_label'          => array(
 			'label'       => __( 'MED Performance: selo', 'proenem-wordpress-theme' ),
 			'description' => __( 'Etiqueta acima do nome. Vazio esconde o selo.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'med_name'          => array(
+		'med_name'           => array(
 			'label'       => __( 'MED Performance: nome', 'proenem-wordpress-theme' ),
 			'description' => __( 'Nome do plano. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'MED Performance', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'med_summary'       => array(
+		'med_summary'        => array(
 			'label'       => __( 'MED Performance: resumo', 'proenem-wordpress-theme' ),
 			'description' => __( 'Frase abaixo do nome. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
 			'type'        => 'textarea',
 		),
-		'med_features'      => array(
+		'med_features'       => array(
 			'label'       => __( 'MED Performance: o que está incluso', 'proenem-wordpress-theme' ),
 			'description' => __( 'Um item por linha. Vazio volta à lista do tema.', 'proenem-wordpress-theme' ),
 			'default'     => $lines(
@@ -294,19 +294,19 @@ function proenem_get_home_plan_copy_settings() {
 			),
 			'type'        => 'textarea',
 		),
-		'med_prefix'        => array(
+		'med_prefix'         => array(
 			'label'       => __( 'MED Performance: prefixo do preço', 'proenem-wordpress-theme' ),
 			'description' => __( 'Texto antes da parcela. Ex.: 12x de R$. Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( '12x de R$', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'med_guarantee'     => array(
+		'med_guarantee'      => array(
 			'label'       => __( 'MED Performance: garantia', 'proenem-wordpress-theme' ),
 			'description' => __( 'Linha abaixo do botão. Vazio esconde a garantia.', 'proenem-wordpress-theme' ),
 			'default'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 			'type'        => 'text',
 		),
-		'med_button'        => array(
+		'med_button'         => array(
 			'label'       => __( 'MED Performance: texto do botão', 'proenem-wordpress-theme' ),
 			'description' => __( 'Vazio volta ao texto do tema.', 'proenem-wordpress-theme' ),
 			'default'     => __( 'Quero a Med Performance', 'proenem-wordpress-theme' ),
