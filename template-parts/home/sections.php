@@ -87,7 +87,7 @@ $plans = array(
 		'summary'       => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
 		'label'         => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
 		'button_label'  => __( 'Quero a Med Performance', 'proenem-wordpress-theme' ),
-		'button_url'    => 'https://pay.hotmart.com/E108194423D?off=mb4xzd1w&bid=1796074363004',
+		'button_url'    => 'https://pay.hotmart.com/E108194423D?off=mb4xzd1w&checkoutMode=10&bid=1796127938074',
 		'features'      => array(
 			__( 'Acesso até dezembro de 2027', 'proenem-wordpress-theme' ),
 			__( 'Plano de estudos personalizado e curso de nivelamento', 'proenem-wordpress-theme' ),
