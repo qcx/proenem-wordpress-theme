@@ -59,8 +59,12 @@ $plans = array(
 	array(
 		'name'          => __( 'ENEM PRO', 'proenem-wordpress-theme' ),
 		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => __( '46,99', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 563,83 à vista', 'proenem-wordpress-theme' ),
+		'price'         => proenem_get_home_plan_price( 'enem_pro_installment' ),
+		'price_details' => sprintf(
+			/* translators: %s: cash price. */
+			__( 'ou R$ %s à vista', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( 'enem_pro_cash' )
+		),
 		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 		'summary'       => __( 'Tudo o que você precisa para organizar sua preparação para o Enem.', 'proenem-wordpress-theme' ),
 		'featured'      => true,
@@ -81,8 +85,12 @@ $plans = array(
 	array(
 		'name'          => __( 'MED Performance', 'proenem-wordpress-theme' ),
 		'price_prefix'  => __( '12x de R$', 'proenem-wordpress-theme' ),
-		'price'         => __( '85,54', 'proenem-wordpress-theme' ),
-		'price_details' => __( 'ou R$ 1.026,51 à vista', 'proenem-wordpress-theme' ),
+		'price'         => proenem_get_home_plan_price( 'med_installment' ),
+		'price_details' => sprintf(
+			/* translators: %s: cash price. */
+			__( 'ou R$ %s à vista', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( 'med_cash' )
+		),
 		'guarantee'     => __( '7 dias de garantia', 'proenem-wordpress-theme' ),
 		'summary'       => __( 'Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação.', 'proenem-wordpress-theme' ),
 		'label'         => __( 'Foco no resultado', 'proenem-wordpress-theme' ),
@@ -125,7 +133,12 @@ $faq_items = array(
 	),
 	array(
 		'question' => __( 'Quanto custa e como posso pagar?', 'proenem-wordpress-theme' ),
-		'answer'   => __( 'O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista.', 'proenem-wordpress-theme' ),
+		'answer'   => sprintf(
+			/* translators: 1: installment price, 2: cash price. */
+			__( 'O ENEM PRO custa 12x de R$ %1$s ou R$ %2$s à vista.', 'proenem-wordpress-theme' ),
+			proenem_get_home_plan_price( 'enem_pro_installment' ),
+			proenem_get_home_plan_price( 'enem_pro_cash' )
+		),
 	),
 	array(
 		'question' => __( 'E se eu não gostar?', 'proenem-wordpress-theme' ),

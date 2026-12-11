@@ -135,7 +135,7 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:512
 #: page-templates/home.php:296
 #: page-templates/home.php:361
-#: template-parts/home/sections.php:222
+#: template-parts/home/sections.php:235
 msgid "Diagnóstico"
 msgstr ""
 
@@ -177,7 +177,7 @@ msgstr ""
 #: page-templates/home-variant-oferta.php:64
 #: page-templates/home.php:302
 #: page-templates/home.php:784
-#: template-parts/home/sections.php:645
+#: template-parts/home/sections.php:658
 msgid "ENEM"
 msgstr ""
 
@@ -298,7 +298,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:445
 #: page-templates/home.php:335
-#: template-parts/home/sections.php:196
+#: template-parts/home/sections.php:209
 msgid "Os 4 pilares que organizam a sua aprovação"
 msgstr ""
 
@@ -317,7 +317,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:447
 #: page-templates/home.php:337
-#: template-parts/home/sections.php:198
+#: template-parts/home/sections.php:211
 msgid "O ENEM não é prova de quem estuda mais. É de quem estuda com estratégia."
 msgstr ""
 
@@ -358,7 +358,7 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:465
 #: inc/class-proenem-elementor-home-widget-base.php:505
 #: page-templates/home.php:353
-#: template-parts/home/sections.php:214
+#: template-parts/home/sections.php:227
 msgid "Meta"
 msgstr ""
 
@@ -395,56 +395,56 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:506
 #: page-templates/home.php:354
-#: template-parts/home/sections.php:215
+#: template-parts/home/sections.php:228
 msgid "Seu objetivo vira um plano claro, com prioridades e metas semanais. Você sabe exatamente o que estudar primeiro."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:513
 #: page-templates/home.php:362
-#: template-parts/home/sections.php:223
+#: template-parts/home/sections.php:236
 msgid "Simulados adaptativos mapeiam suas forças e lacunas. Você vê, com dados, onde está e o que rende mais nota agora."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:519
 #: page-templates/home.php:369
-#: template-parts/home/sections.php:230
+#: template-parts/home/sections.php:243
 msgid "Execução"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:520
 #: page-templates/home.php:370
-#: template-parts/home/sections.php:231
+#: template-parts/home/sections.php:244
 msgid "O plano diz o que estudar, quando revisar e como corrigir a rota — sem você se perder no meio do caminho."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:526
 #: inc/promoblack.php:397
 #: page-templates/home.php:377
-#: template-parts/home/sections.php:238
+#: template-parts/home/sections.php:251
 msgid "Performance"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:527
 #: page-templates/home.php:378
-#: template-parts/home/sections.php:239
+#: template-parts/home/sections.php:252
 msgid "Acompanhamos sua evolução e agimos quando você trava ou some. O esforço vira resultado medido, não sensação."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:562
 #: page-templates/home.php:342
-#: template-parts/home/sections.php:203
+#: template-parts/home/sections.php:216
 msgid "Navegação dos pilares"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:563
 #: page-templates/home.php:343
-#: template-parts/home/sections.php:204
+#: template-parts/home/sections.php:217
 msgid "Pilar anterior"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:563
 #: page-templates/home.php:347
-#: template-parts/home/sections.php:208
+#: template-parts/home/sections.php:221
 msgid "Próximo pilar"
 msgstr ""
 
@@ -484,7 +484,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:656
 #: page-templates/home.php:387
-#: template-parts/home/sections.php:248
+#: template-parts/home/sections.php:261
 msgid "Você se identifica?"
 msgstr ""
 
@@ -496,7 +496,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:657
 #: page-templates/home.php:389
-#: template-parts/home/sections.php:250
+#: template-parts/home/sections.php:263
 msgid "Estuda muito"
 msgstr ""
 
@@ -507,7 +507,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:658
 #: page-templates/home.php:390
-#: template-parts/home/sections.php:251
+#: template-parts/home/sections.php:264
 msgid "e a nota"
 msgstr ""
 
@@ -519,7 +519,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:659
 #: page-templates/home.php:391
-#: template-parts/home/sections.php:252
+#: template-parts/home/sections.php:265
 msgid "não"
 msgstr ""
 
@@ -530,7 +530,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:660
 #: page-templates/home.php:392
-#: template-parts/home/sections.php:253
+#: template-parts/home/sections.php:266
 msgid "sobe?"
 msgstr ""
 
@@ -540,7 +540,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:661
 #: page-templates/home.php:452
-#: template-parts/home/sections.php:313
+#: template-parts/home/sections.php:326
 msgid "O esforço, sozinho, não basta."
 msgstr ""
 
@@ -550,7 +550,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:662
 #: page-templates/home.php:454
-#: template-parts/home/sections.php:315
+#: template-parts/home/sections.php:328
 msgid "É preciso"
 msgstr ""
 
@@ -560,13 +560,13 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:663
 #: page-templates/home.php:455
-#: template-parts/home/sections.php:316
+#: template-parts/home/sections.php:329
 msgid "método e acompanhamento."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:664
 #: page-templates/home.php:459
-#: template-parts/home/sections.php:320
+#: template-parts/home/sections.php:333
 msgid "Comece agora"
 msgstr ""
 
@@ -576,13 +576,13 @@ msgid "Badge do botão"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:665
-#: inc/home-shared.php:263
+#: inc/home-shared.php:271
 #: page-templates/home.php:460
 #: page-templates/home.php:679
-#: template-parts/home/sections.php:64
-#: template-parts/home/sections.php:86
-#: template-parts/home/sections.php:321
-#: template-parts/home/sections.php:540
+#: template-parts/home/sections.php:68
+#: template-parts/home/sections.php:94
+#: template-parts/home/sections.php:334
+#: template-parts/home/sections.php:553
 msgid "7 dias de garantia"
 msgstr ""
 
@@ -607,43 +607,43 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:718
 #: page-templates/home.php:403
-#: template-parts/home/sections.php:264
+#: template-parts/home/sections.php:277
 msgid "Estuda"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:719
 #: page-templates/home.php:404
-#: template-parts/home/sections.php:265
+#: template-parts/home/sections.php:278
 msgid "sem direção"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:720
 #: page-templates/home.php:406
-#: template-parts/home/sections.php:267
+#: template-parts/home/sections.php:280
 msgid "Cronograma bonito, mas sem prioridade. Você estuda tudo igual e o resultado não aparece."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:724
 #: page-templates/home.php:417
-#: template-parts/home/sections.php:278
+#: template-parts/home/sections.php:291
 msgid "Trava"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:725
 #: page-templates/home.php:418
-#: template-parts/home/sections.php:279
+#: template-parts/home/sections.php:292
 msgid "em simulados"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:726
 #: page-templates/home.php:420
-#: template-parts/home/sections.php:281
+#: template-parts/home/sections.php:294
 msgid "A nota empaca. Você faz simulado, mas não analisa o erro — e repete o mesmo tropeço."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:730
 #: page-templates/home.php:431
-#: template-parts/home/sections.php:292
+#: template-parts/home/sections.php:305
 msgid "Ansiedade"
 msgstr ""
 
@@ -653,60 +653,60 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:732
 #: page-templates/home.php:435
-#: template-parts/home/sections.php:296
+#: template-parts/home/sections.php:309
 msgid "Pressão da família, medo de não passar e a sensação de estar sempre atrasado."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:736
 #: page-templates/home.php:445
-#: template-parts/home/sections.php:306
+#: template-parts/home/sections.php:319
 msgid "Começa"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:737
 #: page-templates/home.php:446
-#: template-parts/home/sections.php:307
+#: template-parts/home/sections.php:320
 msgid "e abandona"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:738
 #: page-templates/home.php:448
-#: template-parts/home/sections.php:309
+#: template-parts/home/sections.php:322
 msgid "Começa animado e, em duas semanas, larga. Estudar sozinho é difícil quando ninguém te puxa de volta."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:802
 #: inc/class-proenem-elementor-home-widget-base.php:1007
 #: page-templates/home.php:479
-#: template-parts/home/sections.php:340
+#: template-parts/home/sections.php:353
 msgid "Tela da Proenem com a agenda de aulas ao vivo."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:809
 #: inc/class-proenem-elementor-home-widget-base.php:1018
 #: page-templates/home.php:497
-#: template-parts/home/sections.php:358
+#: template-parts/home/sections.php:371
 msgid "Tela do banco de questões da Proenem com filtros e uma questão aberta."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:816
 #: inc/class-proenem-elementor-home-widget-base.php:1029
 #: page-templates/home.php:515
-#: template-parts/home/sections.php:376
+#: template-parts/home/sections.php:389
 msgid "Tela da jornada personalizada da Proenem com o estudo do dia."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:823
 #: inc/class-proenem-elementor-home-widget-base.php:1040
 #: page-templates/home.php:533
-#: template-parts/home/sections.php:394
+#: template-parts/home/sections.php:407
 msgid "Tela da correção de redação da Proenem com nota e avaliação por competência."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:830
 #: inc/class-proenem-elementor-home-widget-base.php:1051
 #: page-templates/home.php:552
-#: template-parts/home/sections.php:413
+#: template-parts/home/sections.php:426
 msgid "Tela de simulados da Proenem."
 msgstr ""
 
@@ -722,7 +722,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:905
 #: page-templates/home.php:566
-#: template-parts/home/sections.php:427
+#: template-parts/home/sections.php:440
 msgid "Explore"
 msgstr ""
 
@@ -732,7 +732,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:906
 #: page-templates/home.php:567
-#: template-parts/home/sections.php:428
+#: template-parts/home/sections.php:441
 msgid "por dentro"
 msgstr ""
 
@@ -742,7 +742,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:907
 #: page-templates/home.php:568
-#: template-parts/home/sections.php:429
+#: template-parts/home/sections.php:442
 msgid "cada detalhe"
 msgstr ""
 
@@ -752,7 +752,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:908
 #: page-templates/home.php:572
-#: template-parts/home/sections.php:433
+#: template-parts/home/sections.php:446
 msgid "Clique em qualquer recurso e veja como funciona — direto na plataforma."
 msgstr ""
 
@@ -762,7 +762,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:909
 #: page-templates/home.php:576
-#: template-parts/home/sections.php:437
+#: template-parts/home/sections.php:450
 msgid "Não é um acervo de vídeos. É um sistema que te diz"
 msgstr ""
 
@@ -772,7 +772,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:910
 #: page-templates/home.php:577
-#: template-parts/home/sections.php:438
+#: template-parts/home/sections.php:451
 msgid "o próximo passo."
 msgstr ""
 
@@ -818,19 +818,19 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1000
 #: page-templates/home.php:469
-#: template-parts/home/sections.php:330
+#: template-parts/home/sections.php:343
 msgid "Aulas ao vivo todos os dias"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1003
 #: page-templates/home.php:472
-#: template-parts/home/sections.php:333
+#: template-parts/home/sections.php:346
 msgid "Aulas ao vivo para manter sua rotina em movimento."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1004
 #: page-templates/home.php:473
-#: template-parts/home/sections.php:334
+#: template-parts/home/sections.php:347
 msgid "Entre em salas guiadas por professores e acompanhe os temas mais importantes da semana."
 msgstr ""
 
@@ -843,19 +843,19 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1011
 #: page-templates/home.php:487
-#: template-parts/home/sections.php:348
+#: template-parts/home/sections.php:361
 msgid "+60 mil questões"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1014
 #: page-templates/home.php:490
-#: template-parts/home/sections.php:351
+#: template-parts/home/sections.php:364
 msgid "Mais de 60 mil questões para treinar com intenção."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1015
 #: page-templates/home.php:491
-#: template-parts/home/sections.php:352
+#: template-parts/home/sections.php:365
 msgid "Filtre por disciplina, assunto e dificuldade para transformar prática em diagnóstico."
 msgstr ""
 
@@ -868,19 +868,19 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1022
 #: page-templates/home.php:505
-#: template-parts/home/sections.php:366
+#: template-parts/home/sections.php:379
 msgid "Plano personalizado"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1025
 #: page-templates/home.php:508
-#: template-parts/home/sections.php:369
+#: template-parts/home/sections.php:382
 msgid "Plano personalizado para estudar o que mais importa agora."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1026
 #: page-templates/home.php:509
-#: template-parts/home/sections.php:370
+#: template-parts/home/sections.php:383
 msgid "A plataforma organiza prioridades a partir da sua meta, tempo disponível e evolução."
 msgstr ""
 
@@ -894,19 +894,19 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1033
 #: page-templates/home.php:184
 #: page-templates/home.php:523
-#: template-parts/home/sections.php:384
+#: template-parts/home/sections.php:397
 msgid "Correção de redação"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1036
 #: page-templates/home.php:526
-#: template-parts/home/sections.php:387
+#: template-parts/home/sections.php:400
 msgid "Correção de redação com devolutiva objetiva."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1037
 #: page-templates/home.php:527
-#: template-parts/home/sections.php:388
+#: template-parts/home/sections.php:401
 msgid "Entenda competência por competência onde melhorar para escrever com mais segurança."
 msgstr ""
 
@@ -920,19 +920,19 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1044
 #: page-templates/home-variant-oferta.php:124
 #: page-templates/home.php:541
-#: template-parts/home/sections.php:402
+#: template-parts/home/sections.php:415
 msgid "Simulados com TRI"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1047
 #: page-templates/home.php:545
-#: template-parts/home/sections.php:406
+#: template-parts/home/sections.php:419
 msgid "Simulados com a mesma lógica de correção do ENEM."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1048
 #: page-templates/home.php:546
-#: template-parts/home/sections.php:407
+#: template-parts/home/sections.php:420
 msgid "Veja sua nota real, a evolução por área e onde focar agora."
 msgstr ""
 
@@ -945,25 +945,25 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1085
 #: page-templates/home.php:579
-#: template-parts/home/sections.php:440
+#: template-parts/home/sections.php:453
 msgid "Controles dos recursos"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1085
 #: page-templates/home.php:580
-#: template-parts/home/sections.php:441
+#: template-parts/home/sections.php:454
 msgid "Mostrar recursos anteriores"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1085
 #: page-templates/home.php:581
-#: template-parts/home/sections.php:442
+#: template-parts/home/sections.php:455
 msgid "Mostrar próximos recursos"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1087
 #: page-templates/home.php:584
-#: template-parts/home/sections.php:445
+#: template-parts/home/sections.php:458
 msgid "Recursos da plataforma"
 msgstr ""
 
@@ -978,13 +978,13 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1125
 #: page-templates/home.php:655
-#: template-parts/home/sections.php:516
+#: template-parts/home/sections.php:529
 msgid "Mais de"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1126
 #: page-templates/home.php:656
-#: template-parts/home/sections.php:517
+#: template-parts/home/sections.php:530
 msgid "60 mil questões —"
 msgstr ""
 
@@ -994,13 +994,13 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1127
 #: page-templates/home.php:657
-#: template-parts/home/sections.php:518
+#: template-parts/home/sections.php:531
 msgid "e um plano que diz qual resolver agora."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1128
 #: page-templates/home.php:659
-#: template-parts/home/sections.php:520
+#: template-parts/home/sections.php:533
 msgid "Questões do ENEM e dos principais vestibulares, com resolução em vídeo. O método escolhe as certas para a sua meta; você só executa."
 msgstr ""
 
@@ -1033,7 +1033,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1190
 #: page-templates/home.php:237
-#: template-parts/home/sections.php:138
+#: template-parts/home/sections.php:151
 msgid "Química"
 msgstr ""
 
@@ -1041,14 +1041,14 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1198
 #: page-templates/home.php:238
 #: page-templates/home.php:245
-#: template-parts/home/sections.php:139
-#: template-parts/home/sections.php:146
+#: template-parts/home/sections.php:152
+#: template-parts/home/sections.php:159
 msgid "Ciências da Natureza"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1197
 #: page-templates/home.php:244
-#: template-parts/home/sections.php:145
+#: template-parts/home/sections.php:158
 msgid "Biologia"
 msgstr ""
 
@@ -1056,26 +1056,26 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1205
 #: page-templates/home.php:251
 #: page-templates/home.php:252
-#: template-parts/home/sections.php:152
-#: template-parts/home/sections.php:153
+#: template-parts/home/sections.php:165
+#: template-parts/home/sections.php:166
 msgid "Matemática"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1211
 #: page-templates/home.php:258
-#: template-parts/home/sections.php:159
+#: template-parts/home/sections.php:172
 msgid "História"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1212
 #: page-templates/home.php:259
-#: template-parts/home/sections.php:160
+#: template-parts/home/sections.php:173
 msgid "Ciências Humanas"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1218
 #: page-templates/home.php:265
-#: template-parts/home/sections.php:166
+#: template-parts/home/sections.php:179
 msgid "Inglês"
 msgstr ""
 
@@ -1083,14 +1083,14 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1226
 #: page-templates/home.php:266
 #: page-templates/home.php:273
-#: template-parts/home/sections.php:167
-#: template-parts/home/sections.php:174
+#: template-parts/home/sections.php:180
+#: template-parts/home/sections.php:187
 msgid "Linguagens"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1225
 #: page-templates/home.php:272
-#: template-parts/home/sections.php:173
+#: template-parts/home/sections.php:186
 msgid "Português"
 msgstr ""
 
@@ -1100,19 +1100,19 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1280
 #: page-templates/home.php:689
-#: template-parts/home/sections.php:550
+#: template-parts/home/sections.php:563
 msgid "Sua preparação completa."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1281
 #: page-templates/home.php:690
-#: template-parts/home/sections.php:551
+#: template-parts/home/sections.php:564
 msgid "Do diagnóstico"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1282
 #: page-templates/home.php:690
-#: template-parts/home/sections.php:551
+#: template-parts/home/sections.php:564
 msgid "até a prova."
 msgstr ""
 
@@ -1205,7 +1205,7 @@ msgstr ""
 #: page-templates/home.php:173
 #: page-templates/home.php:194
 #: template-parts/home/sections.php:61
-#: template-parts/home/sections.php:83
+#: template-parts/home/sections.php:87
 msgid "12x de R$"
 msgstr ""
 
@@ -1359,7 +1359,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1627
 #: page-templates/home.php:747
-#: template-parts/home/sections.php:608
+#: template-parts/home/sections.php:621
 msgid "Leve o"
 msgstr ""
 
@@ -1369,19 +1369,19 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1629
 #: page-templates/home.php:748
-#: template-parts/home/sections.php:609
+#: template-parts/home/sections.php:622
 msgid "para a"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1630
 #: page-templates/home.php:748
-#: template-parts/home/sections.php:609
+#: template-parts/home/sections.php:622
 msgid "sua escola."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1631
 #: page-templates/home.php:750
-#: template-parts/home/sections.php:611
+#: template-parts/home/sections.php:624
 msgid "Planos especiais para instituições que querem oferecer a melhor preparação para o ENEM: plataforma, apostilas e acompanhamento por aluno."
 msgstr ""
 
@@ -1389,68 +1389,68 @@ msgstr ""
 #: inc/class-proenem-elementor-home-widget-base.php:1746
 #: page-templates/home.php:751
 #: page-templates/home.php:789
-#: template-parts/home/sections.php:612
-#: template-parts/home/sections.php:650
+#: template-parts/home/sections.php:625
+#: template-parts/home/sections.php:663
 msgid "Falar com nossa equipe"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1672
 #: page-templates/home.php:759
-#: template-parts/home/sections.php:620
+#: template-parts/home/sections.php:633
 msgid "Combo plataforma + apostilas"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1673
 #: page-templates/home.php:760
-#: template-parts/home/sections.php:621
+#: template-parts/home/sections.php:634
 msgid "Acesso completo à plataforma, mais o kit de apostilas exclusivas entregue na escola."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1677
 #: page-templates/home.php:764
-#: template-parts/home/sections.php:625
+#: template-parts/home/sections.php:638
 msgid "Acompanhe cada aluno"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1678
 #: page-templates/home.php:765
-#: template-parts/home/sections.php:626
+#: template-parts/home/sections.php:639
 msgid "Painel exclusivo para coordenadores e professores com desempenho, simulados e frequência em tempo real."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1682
 #: page-templates/home.php:769
-#: template-parts/home/sections.php:630
+#: template-parts/home/sections.php:643
 msgid "Acesso para todos os alunos"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1683
 #: page-templates/home.php:770
-#: template-parts/home/sections.php:631
+#: template-parts/home/sections.php:644
 msgid "Licenças geradas para todas as turmas. Cada aluno tem seu perfil individual e plano personalizado."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1687
 #: page-templates/home.php:774
-#: template-parts/home/sections.php:635
+#: template-parts/home/sections.php:648
 msgid "Onboarding dedicado"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1688
 #: page-templates/home.php:775
-#: template-parts/home/sections.php:636
+#: template-parts/home/sections.php:649
 msgid "Um especialista cuida da implantação, treina os professores e acompanha os primeiros ciclos."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1713
 #: page-templates/home.php:742
-#: template-parts/home/sections.php:603
+#: template-parts/home/sections.php:616
 msgid "Estudante sorrindo em ambiente escolar."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1714
 #: page-templates/home.php:753
-#: template-parts/home/sections.php:614
+#: template-parts/home/sections.php:627
 msgid "Estudante sorrindo com livros ao fundo."
 msgstr ""
 
@@ -1464,7 +1464,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1745
 #: page-templates/home.php:786
-#: template-parts/home/sections.php:647
+#: template-parts/home/sections.php:660
 msgid "Converse com nossa equipe e receba uma proposta de acordo com o tamanho e o perfil da sua instituição."
 msgstr ""
 
@@ -1474,7 +1474,7 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1779
 #: page-templates/home.php:795
-#: template-parts/home/sections.php:656
+#: template-parts/home/sections.php:669
 msgid "FAQ"
 msgstr ""
 
@@ -1483,14 +1483,14 @@ msgstr ""
 #: inc/class-proenem-elementor-sales-widget-base.php:2706
 #: page-templates/home-promoblack.php:396
 #: page-templates/home.php:797
-#: template-parts/home/sections.php:658
+#: template-parts/home/sections.php:671
 msgid "Perguntas"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1781
 #: page-templates/home-promoblack.php:397
 #: page-templates/home.php:798
-#: template-parts/home/sections.php:659
+#: template-parts/home/sections.php:672
 msgid "frequentes"
 msgstr ""
 
@@ -1529,26 +1529,26 @@ msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1813
 #: page-templates/home.php:226
-#: template-parts/home/sections.php:123
+#: template-parts/home/sections.php:131
 msgid "Posso entrar em qualquer época do ano?"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1814
 #: page-templates/home.php:227
-#: template-parts/home/sections.php:124
+#: template-parts/home/sections.php:132
 msgid "Pode. O diagnóstico inicial ajusta o plano ao seu momento e ao tempo até a prova."
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1817
 #: page-templates/home.php:230
-#: template-parts/home/sections.php:131
+#: template-parts/home/sections.php:144
 msgid "E se eu não gostar?"
 msgstr ""
 
 #: inc/class-proenem-elementor-home-widget-base.php:1818
 #: inc/class-proenem-elementor-home-widget-base.php:1833
 #: page-templates/home.php:231
-#: template-parts/home/sections.php:132
+#: template-parts/home/sections.php:145
 msgid "Você tem 7 dias após a compra para experimentar o plano. Se não gostar, pode cancelar dentro desse prazo e usar a garantia."
 msgstr ""
 
@@ -2394,7 +2394,7 @@ msgid "Planos da home"
 msgstr ""
 
 #: inc/customizer.php:54
-msgid "Links de checkout dos dois planos nas variantes da home. Vazio volta ao link que veio com o tema."
+msgid "Links e preços dos dois planos nas variantes da home. Um campo vazio volta ao valor que veio com o tema."
 msgstr ""
 
 #: inc/customizer.php:125
@@ -2413,6 +2413,38 @@ msgstr ""
 msgid "Botão \"Quero a Med Performance\" nas variantes da home. Vazio volta ao link que veio com o tema."
 msgstr ""
 
+#: inc/customizer.php:147
+msgid "ENEM PRO: parcela"
+msgstr ""
+
+#: inc/customizer.php:148
+msgid "Número em destaque, sem o \"12x de R$\". Ex.: 46,99. Vazio volta ao valor do tema."
+msgstr ""
+
+#: inc/customizer.php:152
+msgid "ENEM PRO: preço à vista"
+msgstr ""
+
+#: inc/customizer.php:153
+msgid "Só o número da linha \"ou R$ … à vista\". Ex.: 563,83. Vazio volta ao valor do tema."
+msgstr ""
+
+#: inc/customizer.php:157
+msgid "MED Performance: parcela"
+msgstr ""
+
+#: inc/customizer.php:158
+msgid "Número em destaque, sem o \"12x de R$\". Ex.: 85,54. Vazio volta ao valor do tema."
+msgstr ""
+
+#: inc/customizer.php:162
+msgid "MED Performance: preço à vista"
+msgstr ""
+
+#: inc/customizer.php:163
+msgid "Só o número da linha \"ou R$ … à vista\". Ex.: 1.026,51. Vazio volta ao valor do tema."
+msgstr ""
+
 #: inc/elementor-sales-widgets.php:70
 msgid "Proenem LP"
 msgstr ""
@@ -2423,8 +2455,8 @@ msgstr ""
 
 #: inc/home-shared.php:259
 #: template-parts/home/sections.php:60
-#: template-parts/home/sections.php:195
-#: template-parts/home/sections.php:608
+#: template-parts/home/sections.php:208
+#: template-parts/home/sections.php:621
 msgid "ENEM PRO"
 msgstr ""
 
@@ -2433,46 +2465,50 @@ msgstr ""
 msgid "12x de"
 msgstr ""
 
-#: inc/home-shared.php:261
-msgid "R$ 46,99"
+#. translators: %s: installment price.
+#: inc/home-shared.php:263
+#, php-format
+msgid "R$ %s"
 msgstr ""
 
-#: inc/home-shared.php:262
-msgid "ou R$ 563,83 à vista, com 12 meses de acesso"
+#. translators: %s: cash price.
+#: inc/home-shared.php:268
+#, php-format
+msgid "ou R$ %s à vista, com 12 meses de acesso"
 msgstr ""
 
-#: inc/home-shared.php:284
+#: inc/home-shared.php:292
 #: inc/template-tags.php:2292
 msgid "USP"
 msgstr ""
 
-#: inc/home-shared.php:288
+#: inc/home-shared.php:296
 #: inc/template-tags.php:2280
 msgid "Unicamp"
 msgstr ""
 
-#: inc/home-shared.php:292
+#: inc/home-shared.php:300
 #: inc/template-tags.php:2268
 msgid "UFRJ"
 msgstr ""
 
-#: inc/home-shared.php:296
+#: inc/home-shared.php:304
 #: inc/template-tags.php:2286
 msgid "UFMG"
 msgstr ""
 
-#: inc/home-shared.php:300
+#: inc/home-shared.php:308
 #: inc/template-tags.php:2274
 msgid "UFRGS"
 msgstr ""
 
-#: inc/home-shared.php:304
+#: inc/home-shared.php:312
 #: inc/template-tags.php:2298
 msgid "Unifesp"
 msgstr ""
 
 #. translators: %s: Number of days left until the exam.
-#: inc/home-shared.php:360
+#: inc/home-shared.php:368
 #, php-format
 msgid "Falta %s dia para a prova"
 msgid_plural "Faltam %s dias para a prova"
@@ -2754,7 +2790,7 @@ msgid "Aula Vip TRI na Prática"
 msgstr ""
 
 #: inc/promoblack.php:371
-#: template-parts/home/sections.php:98
+#: template-parts/home/sections.php:106
 msgid "Check-ups semanais com boletim de desempenho"
 msgstr ""
 
@@ -2816,7 +2852,7 @@ msgid "Curso de Nivelamento"
 msgstr ""
 
 #: inc/promoblack.php:445
-#: template-parts/home/sections.php:74
+#: template-parts/home/sections.php:78
 msgid "Apostilas completas em PDF"
 msgstr ""
 
@@ -2922,7 +2958,7 @@ msgid "Sim, em até 12x."
 msgstr ""
 
 #: inc/promoblack.php:532
-#: template-parts/home/sections.php:119
+#: template-parts/home/sections.php:127
 msgid "Por quanto tempo tenho acesso?"
 msgstr ""
 
@@ -3514,8 +3550,8 @@ msgstr ""
 #: page-templates/home.php:316
 #: page-templates/home.php:338
 #: page-templates/home.php:678
-#: template-parts/home/sections.php:199
-#: template-parts/home/sections.php:539
+#: template-parts/home/sections.php:212
+#: template-parts/home/sections.php:552
 msgid "Ver planos e preços"
 msgstr ""
 
@@ -3913,7 +3949,7 @@ msgid "Plataforma com preparação ENEM completa."
 msgstr ""
 
 #: page-templates/home.php:200
-#: template-parts/home/sections.php:67
+#: template-parts/home/sections.php:71
 msgid "Estude no seu ritmo"
 msgstr ""
 
@@ -3946,7 +3982,7 @@ msgid "PDFs completos"
 msgstr ""
 
 #: page-templates/home.php:210
-#: template-parts/home/sections.php:76
+#: template-parts/home/sections.php:80
 msgid "Simulados com nota TRI"
 msgstr ""
 
@@ -3957,128 +3993,128 @@ msgstr ""
 #: page-templates/home.php:325
 #: page-templates/home.php:733
 #: page-templates/home.php:736
-#: template-parts/home/sections.php:186
-#: template-parts/home/sections.php:594
-#: template-parts/home/sections.php:597
+#: template-parts/home/sections.php:199
+#: template-parts/home/sections.php:607
+#: template-parts/home/sections.php:610
 msgid "Sua aprovação não é sorte. É método."
 msgstr ""
 
 #: page-templates/home.php:326
 #: page-templates/home.php:734
 #: page-templates/home.php:737
-#: template-parts/home/sections.php:187
-#: template-parts/home/sections.php:595
-#: template-parts/home/sections.php:598
+#: template-parts/home/sections.php:200
+#: template-parts/home/sections.php:608
+#: template-parts/home/sections.php:611
 msgid "Estude com estratégia, não com mais horas."
 msgstr ""
 
 #: page-templates/home.php:432
-#: template-parts/home/sections.php:293
+#: template-parts/home/sections.php:306
 msgid "&"
 msgstr ""
 
 #: page-templates/home.php:433
-#: template-parts/home/sections.php:294
+#: template-parts/home/sections.php:307
 msgid "insegurança"
 msgstr ""
 
 #: page-templates/home.php:474
-#: template-parts/home/sections.php:335
+#: template-parts/home/sections.php:348
 msgid "proenem.com.br/app/aulas-ao-vivo"
 msgstr ""
 
 #: page-templates/home.php:481
-#: template-parts/home/sections.php:342
+#: template-parts/home/sections.php:355
 msgid "Agenda diária de aulas"
 msgstr ""
 
 #: page-templates/home.php:482
-#: template-parts/home/sections.php:343
+#: template-parts/home/sections.php:356
 msgid "Revisões próximas das provas"
 msgstr ""
 
 #: page-templates/home.php:483
-#: template-parts/home/sections.php:344
+#: template-parts/home/sections.php:357
 msgid "Registro do que você já assistiu"
 msgstr ""
 
 #: page-templates/home.php:492
-#: template-parts/home/sections.php:353
+#: template-parts/home/sections.php:366
 msgid "proenem.com.br/app/questoes"
 msgstr ""
 
 #: page-templates/home.php:499
-#: template-parts/home/sections.php:360
+#: template-parts/home/sections.php:373
 msgid "Questões por área do conhecimento"
 msgstr ""
 
 #: page-templates/home.php:500
-#: template-parts/home/sections.php:361
+#: template-parts/home/sections.php:374
 msgid "Resoluções comentadas"
 msgstr ""
 
 #: page-templates/home.php:501
-#: template-parts/home/sections.php:362
+#: template-parts/home/sections.php:375
 msgid "Histórico de acertos e erros"
 msgstr ""
 
 #: page-templates/home.php:510
-#: template-parts/home/sections.php:371
+#: template-parts/home/sections.php:384
 msgid "proenem.com.br/app/plano"
 msgstr ""
 
 #: page-templates/home.php:517
-#: template-parts/home/sections.php:378
+#: template-parts/home/sections.php:391
 msgid "Rotina ajustada por meta"
 msgstr ""
 
 #: page-templates/home.php:518
-#: template-parts/home/sections.php:379
+#: template-parts/home/sections.php:392
 msgid "Prioridade por lacuna"
 msgstr ""
 
 #: page-templates/home.php:519
-#: template-parts/home/sections.php:380
+#: template-parts/home/sections.php:393
 msgid "Próximas ações sempre visíveis"
 msgstr ""
 
 #: page-templates/home.php:528
-#: template-parts/home/sections.php:389
+#: template-parts/home/sections.php:402
 msgid "proenem.com.br/app/redacao"
 msgstr ""
 
 #: page-templates/home.php:535
-#: template-parts/home/sections.php:396
+#: template-parts/home/sections.php:409
 msgid "Comentários por competência"
 msgstr ""
 
 #: page-templates/home.php:536
-#: template-parts/home/sections.php:397
+#: template-parts/home/sections.php:410
 msgid "Plano de reescrita"
 msgstr ""
 
 #: page-templates/home.php:537
-#: template-parts/home/sections.php:398
+#: template-parts/home/sections.php:411
 msgid "Evolução por envio"
 msgstr ""
 
 #: page-templates/home.php:547
-#: template-parts/home/sections.php:408
+#: template-parts/home/sections.php:421
 msgid "proenem.com.br/app/simulados-com-tri"
 msgstr ""
 
 #: page-templates/home.php:554
-#: template-parts/home/sections.php:415
+#: template-parts/home/sections.php:428
 msgid "Nota real estimada pelo TRI"
 msgstr ""
 
 #: page-templates/home.php:555
-#: template-parts/home/sections.php:416
+#: template-parts/home/sections.php:429
 msgid "Comparativo com aprovados"
 msgstr ""
 
 #: page-templates/home.php:556
-#: template-parts/home/sections.php:417
+#: template-parts/home/sections.php:430
 msgid "Diagnóstico por área e tópico"
 msgstr ""
 
@@ -4087,27 +4123,27 @@ msgid "Escolha pelo seu prazo: a turma até o dia da prova ou a plataforma compl
 msgstr ""
 
 #: page-templates/home.php:783
-#: template-parts/home/sections.php:644
+#: template-parts/home/sections.php:657
 msgid "Pronto para"
 msgstr ""
 
 #: page-templates/home.php:783
-#: template-parts/home/sections.php:644
+#: template-parts/home/sections.php:657
 msgid "transformar"
 msgstr ""
 
 #: page-templates/home.php:783
-#: template-parts/home/sections.php:644
+#: template-parts/home/sections.php:657
 msgid "a"
 msgstr ""
 
 #: page-templates/home.php:784
-#: template-parts/home/sections.php:645
+#: template-parts/home/sections.php:658
 msgid "preparação para o"
 msgstr ""
 
 #: page-templates/home.php:784
-#: template-parts/home/sections.php:645
+#: template-parts/home/sections.php:658
 msgid "na sua escola?"
 msgstr ""
 
@@ -4426,157 +4462,150 @@ msgstr ""
 msgid "Compartilhar no LinkedIn"
 msgstr ""
 
-#: template-parts/home/sections.php:62
-msgid "46,99"
-msgstr ""
-
-#: template-parts/home/sections.php:63
-msgid "ou R$ 563,83 à vista"
-msgstr ""
-
+#. translators: %s: cash price.
 #: template-parts/home/sections.php:65
+#: template-parts/home/sections.php:91
+#, php-format
+msgid "ou R$ %s à vista"
+msgstr ""
+
+#: template-parts/home/sections.php:69
 msgid "Tudo o que você precisa para organizar sua preparação para o Enem."
 msgstr ""
 
-#: template-parts/home/sections.php:68
+#: template-parts/home/sections.php:72
 msgid "Quero o Enem Pro"
 msgstr ""
 
-#: template-parts/home/sections.php:71
+#: template-parts/home/sections.php:75
 msgid "Diagnóstico inicial e nota prevista"
 msgstr ""
 
-#: template-parts/home/sections.php:72
+#: template-parts/home/sections.php:76
 msgid "Cronograma de estudos personalizado até a prova"
 msgstr ""
 
-#: template-parts/home/sections.php:73
+#: template-parts/home/sections.php:77
 msgid "Aulas gravadas com professores do Pro"
 msgstr ""
 
-#: template-parts/home/sections.php:75
+#: template-parts/home/sections.php:79
 msgid "Banco de questões para praticar"
 msgstr ""
 
-#: template-parts/home/sections.php:77
+#: template-parts/home/sections.php:81
 msgid "2 correções de redação por mês"
 msgstr ""
 
-#: template-parts/home/sections.php:78
+#: template-parts/home/sections.php:82
 msgid "Acesso por 12 meses"
 msgstr ""
 
-#: template-parts/home/sections.php:82
+#: template-parts/home/sections.php:86
 msgid "MED Performance"
 msgstr ""
 
-#: template-parts/home/sections.php:84
-msgid "85,54"
-msgstr ""
-
-#: template-parts/home/sections.php:85
-msgid "ou R$ 1.026,51 à vista"
-msgstr ""
-
-#: template-parts/home/sections.php:87
+#: template-parts/home/sections.php:95
 msgid "Conteúdo, estratégia e orientação para acompanhar sua evolução rumo à aprovação."
 msgstr ""
 
-#: template-parts/home/sections.php:88
+#: template-parts/home/sections.php:96
 msgid "Foco no resultado"
 msgstr ""
 
-#: template-parts/home/sections.php:89
+#: template-parts/home/sections.php:97
 msgid "Quero a Med Performance"
 msgstr ""
 
-#: template-parts/home/sections.php:92
+#: template-parts/home/sections.php:100
 msgid "Acesso até dezembro de 2027"
 msgstr ""
 
-#: template-parts/home/sections.php:93
+#: template-parts/home/sections.php:101
 msgid "Plano de estudos personalizado e curso de nivelamento"
 msgstr ""
 
-#: template-parts/home/sections.php:94
+#: template-parts/home/sections.php:102
 msgid "576 módulos de aulas gravadas e apostilas em PDF"
 msgstr ""
 
-#: template-parts/home/sections.php:95
+#: template-parts/home/sections.php:103
 msgid "Banco com mais de 50 mil questões"
 msgstr ""
 
-#: template-parts/home/sections.php:96
+#: template-parts/home/sections.php:104
 msgid "Aprofundamentos em Matemática e Natureza"
 msgstr ""
 
-#: template-parts/home/sections.php:97
+#: template-parts/home/sections.php:105
 msgid "10 simulados com nota TRI"
 msgstr ""
 
-#: template-parts/home/sections.php:99
+#: template-parts/home/sections.php:107
 msgid "Assistente virtual de estudos e tira-dúvidas"
 msgstr ""
 
-#: template-parts/home/sections.php:100
+#: template-parts/home/sections.php:108
 msgid "4 correções de redação por mês"
 msgstr ""
 
-#: template-parts/home/sections.php:101
+#: template-parts/home/sections.php:109
 msgid "A partir de fevereiro de 2027:"
 msgstr ""
 
-#: template-parts/home/sections.php:102
+#: template-parts/home/sections.php:110
 msgid "Aulas ao vivo de seg a sex"
 msgstr ""
 
-#: template-parts/home/sections.php:103
+#: template-parts/home/sections.php:111
 msgid "Mentoria de Performance VIP e metodologia Arrase na TRI"
 msgstr ""
 
-#: template-parts/home/sections.php:104
+#: template-parts/home/sections.php:112
 msgid "Comunidade de redação"
 msgstr ""
 
-#: template-parts/home/sections.php:111
+#: template-parts/home/sections.php:119
 msgid "O que é o ENEM PRO?"
 msgstr ""
 
-#: template-parts/home/sections.php:112
+#: template-parts/home/sections.php:120
 msgid "Uma plataforma de preparação para o ENEM que combina meta, diagnóstico, execução e performance para organizar seus estudos e transformar esforço em nota."
 msgstr ""
 
-#: template-parts/home/sections.php:115
+#: template-parts/home/sections.php:123
 msgid "O que está incluído no ENEM PRO?"
 msgstr ""
 
-#: template-parts/home/sections.php:116
+#: template-parts/home/sections.php:124
 msgid "Diagnóstico inicial com nota prevista, banco com mais de 55 mil questões, cronograma personalizado até o dia da prova, 2 correções de redação por mês, aulas gravadas com os melhores professores, PDFs completos e simulados com nota TRI."
 msgstr ""
 
-#: template-parts/home/sections.php:120
+#: template-parts/home/sections.php:128
 msgid "O acesso dura 12 meses a partir da compra, para você estudar no seu ritmo."
 msgstr ""
 
-#: template-parts/home/sections.php:127
+#: template-parts/home/sections.php:135
 msgid "Quanto custa e como posso pagar?"
 msgstr ""
 
-#: template-parts/home/sections.php:128
-msgid "O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista."
+#. translators: 1: installment price, 2: cash price.
+#: template-parts/home/sections.php:138
+#, php-format
+msgid "O ENEM PRO custa 12x de R$ %1$s ou R$ %2$s à vista."
 msgstr ""
 
-#: template-parts/home/sections.php:188
-#: template-parts/home/sections.php:596
-#: template-parts/home/sections.php:599
+#: template-parts/home/sections.php:201
+#: template-parts/home/sections.php:609
+#: template-parts/home/sections.php:612
 msgid "Conheça o ENEM PRO"
 msgstr ""
 
-#: template-parts/home/sections.php:197
+#: template-parts/home/sections.php:210
 msgid "O ENEM PRO não é um cronograma bonito. É um sistema que te acompanha do primeiro diagnóstico até a vaga — dizendo o que fazer agora e corrigindo a rota quando você trava."
 msgstr ""
 
-#: template-parts/home/sections.php:553
+#: template-parts/home/sections.php:566
 msgid "Plataforma completa por 12 meses, com diagnóstico, plano personalizado, aulas, questões, simulados e redação. Com 7 dias de garantia."
 msgstr ""
 

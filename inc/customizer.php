@@ -51,12 +51,12 @@ function proenem_customize_register( $wp_customize ) {
 		'proenem_home_plans_section',
 		array(
 			'title'       => esc_html__( 'Planos da home', 'proenem-wordpress-theme' ),
-			'description' => esc_html__( 'Links de checkout dos dois planos nas variantes da home. Vazio volta ao link que veio com o tema.', 'proenem-wordpress-theme' ),
+			'description' => esc_html__( 'Links e preços dos dois planos nas variantes da home. Um campo vazio volta ao valor que veio com o tema.', 'proenem-wordpress-theme' ),
 			'priority'    => 160,
 		)
 	);
 
-	foreach ( proenem_get_home_plan_checkout_settings() as $key => $setting ) {
+	foreach ( proenem_get_home_plan_customizer_fields() as $key => $setting ) {
 		$id = proenem_home_plan_checkout_setting_id( $key );
 
 		$wp_customize->add_setting(
@@ -64,7 +64,7 @@ function proenem_customize_register( $wp_customize ) {
 			array(
 				'default'           => $setting['default'],
 				'capability'        => 'edit_theme_options',
-				'sanitize_callback' => 'esc_url_raw',
+				'sanitize_callback' => 'url' === $setting['type'] ? 'esc_url_raw' : 'proenem_sanitize_home_plan_price',
 				'transport'         => 'refresh',
 				'type'              => 'theme_mod',
 			)
@@ -77,7 +77,7 @@ function proenem_customize_register( $wp_customize ) {
 				'description' => $setting['description'],
 				'section'     => 'proenem_home_plans_section',
 				'settings'    => $id,
-				'type'        => 'url',
+				'type'        => $setting['type'],
 			)
 		);
 	}
@@ -135,6 +135,77 @@ function proenem_get_home_plan_checkout_settings() {
 }
 
 /**
+ * Get the editable prices of the two home plans.
+ *
+ * The stored value is only the number. The surrounding copy stays in the template.
+ *
+ * @return array<string,array{label:string,description:string,default:string}>
+ */
+function proenem_get_home_plan_price_settings() {
+	return array(
+		'enem_pro_installment' => array(
+			'label'       => __( 'ENEM PRO: parcela', 'proenem-wordpress-theme' ),
+			'description' => __( 'Número em destaque, sem o "12x de R$". Ex.: 46,99. Vazio volta ao valor do tema.', 'proenem-wordpress-theme' ),
+			'default'     => '46,99',
+		),
+		'enem_pro_cash'        => array(
+			'label'       => __( 'ENEM PRO: preço à vista', 'proenem-wordpress-theme' ),
+			'description' => __( 'Só o número da linha "ou R$ … à vista". Ex.: 563,83. Vazio volta ao valor do tema.', 'proenem-wordpress-theme' ),
+			'default'     => '563,83',
+		),
+		'med_installment'      => array(
+			'label'       => __( 'MED Performance: parcela', 'proenem-wordpress-theme' ),
+			'description' => __( 'Número em destaque, sem o "12x de R$". Ex.: 85,54. Vazio volta ao valor do tema.', 'proenem-wordpress-theme' ),
+			'default'     => '85,54',
+		),
+		'med_cash'             => array(
+			'label'       => __( 'MED Performance: preço à vista', 'proenem-wordpress-theme' ),
+			'description' => __( 'Só o número da linha "ou R$ … à vista". Ex.: 1.026,51. Vazio volta ao valor do tema.', 'proenem-wordpress-theme' ),
+			'default'     => '1.026,51',
+		),
+	);
+}
+
+/**
+ * Get the Customizer fields of the home plans, with each plan's link next to its prices.
+ *
+ * @return array<string,array{label:string,description:string,default:string,type:string}>
+ */
+function proenem_get_home_plan_customizer_fields() {
+	$urls   = proenem_get_home_plan_checkout_settings();
+	$prices = proenem_get_home_plan_price_settings();
+	$fields = array();
+
+	foreach ( array( 'enem_pro', 'med' ) as $plan ) {
+		$fields[ $plan ] = array_merge( $urls[ $plan ], array( 'type' => 'url' ) );
+
+		foreach ( array( 'installment', 'cash' ) as $part ) {
+			$key            = $plan . '_' . $part;
+			$fields[ $key ] = array_merge( $prices[ $key ], array( 'type' => 'text' ) );
+		}
+	}
+
+	return $fields;
+}
+
+/**
+ * Keep only the numeric part of a home plan price.
+ *
+ * @param mixed $value Raw value.
+ * @return string
+ */
+function proenem_sanitize_home_plan_price( $value ) {
+	if ( ! is_string( $value ) ) {
+		return '';
+	}
+
+	$value = trim( wp_strip_all_tags( $value ) );
+	$value = preg_replace( '/^R\$\s*/u', '', $value );
+
+	return is_string( $value ) ? trim( $value ) : '';
+}
+
+/**
  * Get the theme mod name of a home plan checkout setting.
  *
  * @param string $key Setting key.
@@ -167,6 +238,28 @@ function proenem_get_home_plan_checkout_url( $key ) {
 	}
 
 	$value = esc_url_raw( trim( $value ) );
+
+	return '' === $value ? $default : $value;
+}
+
+/**
+ * Get a home plan price.
+ *
+ * An empty saved value falls back to the number shipped with the theme.
+ *
+ * @param string $key Setting key.
+ * @return string
+ */
+function proenem_get_home_plan_price( $key ) {
+	$settings = proenem_get_home_plan_price_settings();
+
+	if ( ! isset( $settings[ $key ] ) ) {
+		return '';
+	}
+
+	$default = $settings[ $key ]['default'];
+	$value   = get_theme_mod( proenem_home_plan_checkout_setting_id( $key ), $default );
+	$value   = proenem_sanitize_home_plan_price( $value );
 
 	return '' === $value ? $default : $value;
 }
