@@ -2,20 +2,20 @@
 # This file is distributed under the Proprietary.
 msgid ""
 msgstr ""
-"Project-Id-Version: Proenem 0.24.4\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/proenem-wordpress-theme\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Proenem\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Proenem\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: \n"
+"Project-Id-Version: Proenem 0.24.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/proenem-wordpress-theme\n"
 "X-Domain: proenem-wordpress-theme\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 #: inc/elementor-sales-widgets.php:62
 #: inc/template-tags.php:3005
 #: inc/template-tags.php:3393
@@ -25,22 +25,22 @@ msgid "Proenem"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://www.proenem.com.br/"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:6
 msgid "Tema WordPress do Proenem."
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "Rafael Carvalho"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://carvalhorafael.com/"
 msgstr ""
 
@@ -2410,11 +2410,11 @@ msgid "12x de"
 msgstr ""
 
 #: inc/home-shared.php:261
-msgid "R$ 32,89"
+msgid "R$ 46,99"
 msgstr ""
 
 #: inc/home-shared.php:262
-msgid "ou R$ 394,68 à vista, com 12 meses de acesso"
+msgid "ou R$ 563,83 à vista, com 12 meses de acesso"
 msgstr ""
 
 #: inc/home-shared.php:284
@@ -3162,6 +3162,7 @@ msgstr ""
 
 #. Template Name of the theme
 #: inc/template-tags.php:657
+#: page-templates/free-materials.php:3
 #: taxonomy-material_categoria.php:14
 msgid "Materiais gratuitos"
 msgstr ""
@@ -3538,6 +3539,7 @@ msgid "Todos os materiais"
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/home-promoblack.php:3
 msgid "Proenem Home - PROMOBLACK"
 msgstr ""
 
@@ -3702,6 +3704,7 @@ msgid "O lote atual da PROMOBLACK acaba em %s."
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/home-variant-oferta.php:3
 msgid "Proenem Home - Variante A (Oferta direta)"
 msgstr ""
 
@@ -3771,6 +3774,7 @@ msgid "Alunos aprovados em"
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/home-variant-prova.php:3
 msgid "Proenem Home - Variante B (Prova social)"
 msgstr ""
 
@@ -3819,6 +3823,7 @@ msgid "Aprovados em %s e em dezenas de outras universidades públicas."
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/home.php:3
 msgid "Proenem Home"
 msgstr ""
 
@@ -4083,6 +4088,7 @@ msgid "na sua escola?"
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/testimonials.php:3
 msgid "Depoimentos"
 msgstr ""
 
@@ -4397,11 +4403,11 @@ msgid "Compartilhar no LinkedIn"
 msgstr ""
 
 #: template-parts/home/sections.php:62
-msgid "32,89"
+msgid "46,99"
 msgstr ""
 
 #: template-parts/home/sections.php:63
-msgid "ou R$ 394,68 à vista"
+msgid "ou R$ 563,83 à vista"
 msgstr ""
 
 #: template-parts/home/sections.php:65
@@ -4441,11 +4447,11 @@ msgid "MED Performance"
 msgstr ""
 
 #: template-parts/home/sections.php:84
-msgid "59,88"
+msgid "85,54"
 msgstr ""
 
 #: template-parts/home/sections.php:85
-msgid "ou R$ 718,56 à vista"
+msgid "ou R$ 1.026,51 à vista"
 msgstr ""
 
 #: template-parts/home/sections.php:87
@@ -4533,7 +4539,7 @@ msgid "Quanto custa e como posso pagar?"
 msgstr ""
 
 #: template-parts/home/sections.php:128
-msgid "O ENEM PRO custa 12x de R$ 32,89 ou R$ 394,68 à vista."
+msgid "O ENEM PRO custa 12x de R$ 46,99 ou R$ 563,83 à vista."
 msgstr ""
 
 #: template-parts/home/sections.php:188

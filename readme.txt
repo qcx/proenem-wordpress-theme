@@ -4,7 +4,7 @@ Tags: blog, education, editor-style, custom-logo, custom-menu, featured-images
 Requires at least: 6.5
 Tested up to: 6.6
 Requires PHP: 8.2
-Stable tag: 0.24.4
+Stable tag: 0.24.6
 License: Proprietary
 License URI: LICENSE.md
 
@@ -15,6 +15,12 @@ Tema WordPress do Proenem.
 Tema WordPress do Proenem, estruturado como camada de apresentacao e adaptacao WordPress.
 
 == Changelog ==
+
+= 0.24.6 =
+* Atualiza o checkout da Med Performance na home.
+
+= 0.24.5 =
+* Atualiza os precos e os checkouts de ENEM PRO e MED Performance nas variantes da home.
 
 = 0.24.4 =
 * Os dois planos da home PROMOBLACK passam a dizer "Acesso a plataforma nova a partir de fev/2027" na lista do que esta incluso.

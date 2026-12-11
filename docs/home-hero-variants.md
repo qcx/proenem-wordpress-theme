@@ -46,7 +46,7 @@ As duas variantes vendem a mesma oferta e usam o mesmo rótulo e o mesmo destino
 
 | Posição | Label | Intenção | Destino |
 | --- | --- | --- | --- |
-| Hero das duas variantes | QUERO MÉTODO PRO | Contratação | `https://pay.hotmart.com/T102416176R?off=5na5b8bl&checkoutMode=10` |
+| Hero das duas variantes | QUERO MÉTODO PRO | Contratação | `https://pay.hotmart.com/T102416176R?off=g8l1zrus&checkoutMode=10&bid=1793301508286` |
 | Hero da variante A, secundário | Ver tudo o que está incluído | Secundário | `/#planos` |
 | Hero da variante B, secundário | Ver o que está incluído | Secundário | `/#planos` |
 | Barra móvel da variante A | Quero Método PRO | Contratação | Mesmo checkout do hero |
