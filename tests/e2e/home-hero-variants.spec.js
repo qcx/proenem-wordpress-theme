@@ -111,7 +111,7 @@ for (const variant of VARIANTS) {
     await expect(medPerformance.locator(".pro-home-plan-card__price")).toContainText("ou R$ 1.026,51 à vista");
     await expect(medPerformance.getByRole("link", { name: /quero a med performance/i })).toHaveAttribute(
       "href",
-      "https://pay.hotmart.com/E108194423D?off=mb4xzd1w&bid=1796074363004",
+      "https://pay.hotmart.com/E108194423D?off=mb4xzd1w&checkoutMode=10&bid=1796127938074",
     );
 
     await expect(page.locator(".pro-home-plan-card__guarantee")).toHaveCount(2);
