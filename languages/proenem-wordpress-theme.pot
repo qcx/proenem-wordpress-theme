@@ -2389,6 +2389,30 @@ msgstr ""
 msgid "Cole aqui apenas scripts fornecidos por serviços confiáveis. O código será impresso antes do fechamento do body."
 msgstr ""
 
+#: inc/customizer.php:53
+msgid "Planos da home"
+msgstr ""
+
+#: inc/customizer.php:54
+msgid "Links de checkout dos dois planos nas variantes da home. Vazio volta ao link que veio com o tema."
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "ENEM PRO: link do checkout"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Botão \"Quero o Enem Pro\" nas variantes da home. Vazio volta ao link que veio com o tema."
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "MED Performance: link do checkout"
+msgstr ""
+
+#: inc/customizer.php:131
+msgid "Botão \"Quero a Med Performance\" nas variantes da home. Vazio volta ao link que veio com o tema."
+msgstr ""
+
 #: inc/elementor-sales-widgets.php:70
 msgid "Proenem LP"
 msgstr ""
